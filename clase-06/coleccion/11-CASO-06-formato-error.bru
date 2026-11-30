@@ -1,0 +1,47 @@
+meta {
+  name: CASO-06 · Formato de error · POST /pedidos email inválido → 400 Error
+  type: http
+  seq: 11
+}
+
+post {
+  url: {{baseUrl}}/pedidos
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "carritoId": "{{carritoD}}",
+    "email": "no-es-email",
+    "tarjeta": "4111111111111111"
+  }
+}
+
+script:pre-request {
+  const base = bru.getEnvVar("baseUrl");
+  const creado = await bru.sendRequest({ method: "POST", url: base + "/carritos" });
+  const id = creado.data.id;
+  bru.setVar("carritoD", id);
+  await bru.sendRequest({
+    method: "POST",
+    url: base + "/carritos/" + id + "/items",
+    headers: { "Content-Type": "application/json" },
+    data: { productoId: 3, cantidad: 1 }
+  });
+}
+
+tests {
+  // Contrato: paths./pedidos.post.responses.400 ("Cuerpo inválido (email, ...)")
+  // components.schemas.Error (required: codigo, mensaje, detalles)
+  // components.schemas.NuevoPedido.properties.email.format = email
+  test("CASO-06: 400 si el email no es válido", function () {
+    expect(res.getStatus()).to.equal(400);
+  });
+  test("CASO-06: el error tiene codigo (string), mensaje (string) y detalles (array)", function () {
+    const b = res.getBody();
+    expect(b.codigo).to.be.a("string");
+    expect(b.mensaje).to.be.a("string");
+    expect(b.detalles).to.be.an("array");
+  });
+}

@@ -1,0 +1,20 @@
+meta {
+  name: CASO-05c · Idempotencia · GET /pedidos (no se duplicó)
+  type: http
+  seq: 10
+}
+
+get {
+  url: {{baseUrl}}/pedidos
+  body: none
+  auth: none
+}
+
+tests {
+  // Contrato: paths./pedidos.post.description ("... y no crea otro")
+  // paths./pedidos.get.responses.200 (schema ListaPedidos)
+  test("CASO-05c: hay un solo pedido después del reintento", function () {
+    expect(res.getStatus()).to.equal(200);
+    expect(res.getBody().total).to.equal(1);
+  });
+}

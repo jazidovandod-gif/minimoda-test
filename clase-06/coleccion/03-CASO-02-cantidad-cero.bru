@@ -1,0 +1,29 @@
+meta {
+  name: CASO-02 · Negativo · POST /carritos/{id}/items cantidad 0 → 400
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/carritos/{{carritoA}}/items
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "productoId": 3,
+    "cantidad": 0
+  }
+}
+
+tests {
+  // Contrato: paths./carritos/{carritoId}/items.post.responses.400
+  // components.schemas.NuevoItem.properties.cantidad.minimum = 1
+  test("CASO-02: 400 si la cantidad es 0", function () {
+    expect(res.getStatus()).to.equal(400);
+  });
+  test("CASO-02: el error tiene el esquema Error", function () {
+    expect(res.getBody()).to.have.keys("codigo", "mensaje", "detalles");
+  });
+}

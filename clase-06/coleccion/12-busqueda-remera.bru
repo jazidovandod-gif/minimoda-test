@@ -1,0 +1,25 @@
+meta {
+  name: 12 · Búsqueda · GET /productos/buscar?q=remera (endpoint de carga)
+  type: http
+  seq: 12
+}
+
+get {
+  url: {{baseUrl}}/productos/buscar?q=remera
+  body: none
+  auth: none
+}
+
+params:query {
+  q: remera
+}
+
+tests {
+  // Contrato: paths./productos/buscar.get.responses.200 (schema ResultadoBusqueda)
+  test("búsqueda: estado 200", function () {
+    expect(res.getStatus()).to.equal(200);
+  });
+  test("búsqueda: productos es una lista", function () {
+    expect(res.getBody().productos).to.be.an("array");
+  });
+}

@@ -1,0 +1,29 @@
+meta {
+  name: CASO-01 · Negativo · GET /productos/999 → 404
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/productos/999
+  body: none
+  auth: none
+}
+
+script:pre-request {
+  // Deja los datos en el estado inicial antes de la colección.
+  await bru.sendRequest({
+    method: "POST",
+    url: bru.getEnvVar("baseUrl") + "/reset"
+  });
+}
+
+tests {
+  // Contrato: paths./productos/{id}.get.responses.404 (schema Error)
+  test("CASO-01: 404 si el producto no existe", function () {
+    expect(res.getStatus()).to.equal(404);
+  });
+  test("CASO-01: el cuerpo sigue el esquema Error", function () {
+    expect(res.getBody()).to.have.keys("codigo", "mensaje", "detalles");
+  });
+}

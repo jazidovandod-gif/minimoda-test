@@ -1,0 +1,66 @@
+01-CASO-01-producto-inexistente (200 OK) - 5 ms
+Tests
+   ✕ CASO-01: 404 si el producto no existe
+      expected 200 to equal 404
+   ✕ CASO-01: el cuerpo sigue el esquema Error
+      expected { producto: null } to have keys 'codigo', 'mensaje', and 'detalles'
+02-preparar-carrito-a (201 Created) - 4 ms
+Tests
+   ✓ carrito A creado 201
+03-CASO-02-cantidad-cero (201 Created) - 4 ms
+Tests
+   ✕ CASO-02: 400 si la cantidad es 0
+      expected 201 to equal 400
+   ✕ CASO-02: el error tiene el esquema Error
+      expected { id: 'c-1', estado: 'abierto', …(2) } to have keys 'codigo', 'mensaje', and 'detalles'
+04-CASO-03-limite-max (200 OK) - 3 ms
+Tests
+   ✕ CASO-03: max es inclusivo (incluye precio == 5600)
+      expected [] to include 3
+   ✓ CASO-03: 200
+05-preparar-carrito-b (201 Created) - 4 ms
+Tests
+   ✓ carrito B creado 201
+06-preparar-item-b (201 Created) - 2 ms
+Tests
+   ✓ item agregado 201
+07-CASO-04-secuencia-leer-carrito (200 OK) - 4 ms
+Tests
+   ✕ CASO-04: precioUnitario es number (ItemCarrito.precioUnitario: type number)
+      expected '5600' to be a number
+   ✓ CASO-04: 200 y el carrito tiene el item agregado
+08-CASO-05a-pedido-idempotente (201 Created) - 4 ms
+Tests
+   ✓ CASO-05a: 201 pedido confirmado
+09-CASO-05b-pedido-repetido (201 Created) - 4 ms
+Tests
+   ✓ CASO-05b: devuelve el mismo pedido
+   ✓ CASO-05b: encabezado Idempotent-Replayed: true
+10-CASO-05c-un-solo-pedido (200 OK) - 8 ms
+Tests
+   ✓ CASO-05c: hay un solo pedido después del reintento
+11-CASO-06-formato-error (500 Internal Server Error) - 3 ms
+Tests
+   ✕ CASO-06: 400 si el email no es válido
+      expected 500 to equal 400
+   ✕ CASO-06: el error tiene codigo (string), mensaje (string) y detalles (array)
+      expected undefined to be a string
+12-busqueda-remera (200 OK) - 34 ms
+Tests
+   ✓ búsqueda: estado 200
+   ✓ búsqueda: productos es una lista
+
+📊 Execution Summary
+┌───────────────┬─────────────────────────┐
+│ Metric        │         Result          │
+├───────────────┼─────────────────────────┤
+│ Status        │         ✗ FAIL          │
+├───────────────┼─────────────────────────┤
+│ Requests      │ 12 (7 Passed, 5 Failed) │
+├───────────────┼─────────────────────────┤
+│ Tests         │          11/19          │
+├───────────────┼─────────────────────────┤
+│ Assertions    │           0/0           │
+├───────────────┼─────────────────────────┤
+│ Duration (ms) │          2082           │
+└───────────────┴─────────────────────────┘

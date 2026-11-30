@@ -1,0 +1,25 @@
+meta {
+  name: CASO-04 · Secuencia · GET /carritos/{id} después de agregar un item
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/carritos/{{carritoB}}
+  body: none
+  auth: none
+}
+
+tests {
+  // Contrato: paths./carritos/{carritoId}.get.responses.200 (schema Carrito → ItemCarrito)
+  test("CASO-04: 200 y el carrito tiene el item agregado", function () {
+    expect(res.getStatus()).to.equal(200);
+    const item = res.getBody().items.find(i => i.productoId === 3);
+    expect(item).to.exist;
+    expect(item.cantidad).to.equal(1);
+  });
+  test("CASO-04: precioUnitario es number (ItemCarrito.precioUnitario: type number)", function () {
+    const item = res.getBody().items.find(i => i.productoId === 3);
+    expect(item.precioUnitario).to.be.a("number");
+  });
+}

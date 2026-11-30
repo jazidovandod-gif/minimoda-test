@@ -1,0 +1,23 @@
+meta {
+  name: Preparación · POST /carritos (carrito A, para CASO-02)
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/carritos
+  body: none
+  auth: none
+}
+
+script:post-response {
+  bru.setVar("carritoA", res.getBody().id);
+}
+
+tests {
+  // Contrato: paths./carritos.post.responses.201 (schema Carrito)
+  test("carrito A creado 201", function () {
+    expect(res.getStatus()).to.equal(201);
+    expect(res.getBody().estado).to.equal("abierto");
+  });
+}

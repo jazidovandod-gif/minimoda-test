@@ -1,0 +1,7 @@
+defecto_id,severidad,estado
+DEF-01,alta,abierto
+DEF-02,alta,abierto
+DEF-03,media,abierto
+DEF-04,media,abierto
+DEF-05,baja,abierto
+DEF-06,alta,cerrado

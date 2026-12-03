@@ -1,0 +1,1129 @@
+{
+  "confirm": {
+    "htmlLang": null,
+    "mainImgAlt": null,
+    "mainImgHasAlt": false,
+    "thumbAlt": "IMG_2041.jpg",
+    "cartAria": null,
+    "cartText": "",
+    "cartAriaLabelledby": null,
+    "addText": "Agregar al carrito",
+    "addAria": "btn-primary",
+    "offerColor": "rgb(153, 153, 153)",
+    "offerBg": "rgba(0, 0, 0, 0)",
+    "offerContrast": 7.3709355625018365,
+    "offerFontSize": "28px",
+    "offerFontWeight": "600",
+    "sizes": [
+      {
+        "text": "2",
+        "w": 18,
+        "h": 18
+      },
+      {
+        "text": "4",
+        "w": 18,
+        "h": 18
+      },
+      {
+        "text": "6",
+        "w": 18,
+        "h": 18
+      },
+      {
+        "text": "8",
+        "w": 18,
+        "h": 18
+      },
+      {
+        "text": "10",
+        "w": 18,
+        "h": 18
+      },
+      {
+        "text": "12",
+        "w": 18,
+        "h": 18
+      }
+    ]
+  },
+  "tabTrace": [
+    {
+      "i": 1,
+      "tag": "A",
+      "id": "",
+      "className": "marca",
+      "type": "",
+      "text": "MiniModa",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(15, 118, 110) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 24,
+        "y": 50,
+        "w": 107.40625,
+        "h": 36
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": "https://simonethg.github.io/minimoda-test/practicas/clase-07/kit/#"
+    },
+    {
+      "i": 2,
+      "tag": "A",
+      "id": "",
+      "className": "",
+      "type": "",
+      "text": "Bebés",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(31, 41, 55) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 553.140625,
+        "y": 56,
+        "w": 43.9375,
+        "h": 24
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": "https://simonethg.github.io/minimoda-test/practicas/clase-07/kit/#"
+    },
+    {
+      "i": 3,
+      "tag": "A",
+      "id": "",
+      "className": "",
+      "type": "",
+      "text": "Niñas",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(31, 41, 55) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 617.078125,
+        "y": 56,
+        "w": 40.03125,
+        "h": 24
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": "https://simonethg.github.io/minimoda-test/practicas/clase-07/kit/#"
+    },
+    {
+      "i": 4,
+      "tag": "A",
+      "id": "",
+      "className": "",
+      "type": "",
+      "text": "Niños",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(31, 41, 55) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 677.109375,
+        "y": 56,
+        "w": 40.5625,
+        "h": 24
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": "https://simonethg.github.io/minimoda-test/practicas/clase-07/kit/#"
+    },
+    {
+      "i": 5,
+      "tag": "A",
+      "id": "",
+      "className": "",
+      "type": "",
+      "text": "Ofertas",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(31, 41, 55) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 737.671875,
+        "y": 56,
+        "w": 52.59375,
+        "h": 24
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": "https://simonethg.github.io/minimoda-test/practicas/clase-07/kit/#"
+    },
+    {
+      "i": 6,
+      "tag": "BUTTON",
+      "id": "",
+      "className": "icono-carrito",
+      "type": "button",
+      "text": "",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(0, 0, 0) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 1212,
+        "y": 46,
+        "w": 44,
+        "h": 44
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": null
+    },
+    {
+      "i": 7,
+      "tag": "BUTTON",
+      "id": "",
+      "className": "talle",
+      "type": "button",
+      "text": "2",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(0, 0, 0) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 702.359375,
+        "y": 357.390625,
+        "w": 18,
+        "h": 18
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": null
+    },
+    {
+      "i": 8,
+      "tag": "BUTTON",
+      "id": "",
+      "className": "talle",
+      "type": "button",
+      "text": "4",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(0, 0, 0) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 720.359375,
+        "y": 357.390625,
+        "w": 18,
+        "h": 18
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": null
+    },
+    {
+      "i": 9,
+      "tag": "BUTTON",
+      "id": "",
+      "className": "talle",
+      "type": "button",
+      "text": "6",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(255, 255, 255) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 738.359375,
+        "y": 357.390625,
+        "w": 18,
+        "h": 18
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": null
+    },
+    {
+      "i": 10,
+      "tag": "BUTTON",
+      "id": "",
+      "className": "talle",
+      "type": "button",
+      "text": "8",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(0, 0, 0) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 756.359375,
+        "y": 357.390625,
+        "w": 18,
+        "h": 18
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": null
+    },
+    {
+      "i": 11,
+      "tag": "BUTTON",
+      "id": "",
+      "className": "talle",
+      "type": "button",
+      "text": "10",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(0, 0, 0) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 774.359375,
+        "y": 357.390625,
+        "w": 18,
+        "h": 18
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": null
+    },
+    {
+      "i": 12,
+      "tag": "BUTTON",
+      "id": "",
+      "className": "talle",
+      "type": "button",
+      "text": "12",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(0, 0, 0) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 792.359375,
+        "y": 357.390625,
+        "w": 18,
+        "h": 18
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": null
+    },
+    {
+      "i": 13,
+      "tag": "BUTTON",
+      "id": "abrir-guia",
+      "className": "link-guia",
+      "type": "button",
+      "text": "Guía de talles",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(15, 118, 110) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 702.359375,
+        "y": 387.390625,
+        "w": 97.28125,
+        "h": 24
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": null
+    },
+    {
+      "i": 14,
+      "tag": "INPUT",
+      "id": "cant",
+      "className": "",
+      "type": "number",
+      "text": "",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(0, 0, 0) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 775.515625,
+        "y": 431.390625,
+        "w": 64,
+        "h": 38
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": null
+    },
+    {
+      "i": 15,
+      "tag": "BUTTON",
+      "id": "agregar",
+      "className": "btn btn-primario",
+      "type": "button",
+      "text": "Agregar al carrito",
+      "ariaLabel": "btn-primary",
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(255, 255, 255) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 702.359375,
+        "y": 485.390625,
+        "w": 185.203125,
+        "h": 53.5
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": null
+    },
+    {
+      "i": 16,
+      "tag": "INPUT",
+      "id": "email",
+      "className": "",
+      "type": "email",
+      "text": "",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": "Tu email",
+      "outline": "rgb(0, 0, 0) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 380,
+        "y": 822.25,
+        "w": 370.96875,
+        "h": 53.5
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": true,
+      "href": null
+    },
+    {
+      "i": 17,
+      "tag": "BUTTON",
+      "id": "",
+      "className": "btn btn-primario",
+      "type": "submit",
+      "text": "Suscribirme",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(255, 255, 255) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 758.96875,
+        "y": 822.25,
+        "w": 141.03125,
+        "h": 53.5
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": true,
+      "href": null
+    },
+    {
+      "i": 18,
+      "tag": "BUTTON",
+      "id": "aceptar-cookies",
+      "className": "",
+      "type": "button",
+      "text": "Aceptar",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(31, 41, 55) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 763.15625,
+        "y": 820,
+        "w": 88.21875,
+        "h": 40
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": true,
+      "href": null
+    },
+    {
+      "i": 19,
+      "tag": "BODY",
+      "id": "",
+      "className": "",
+      "text": "Hasta 3 cuotas sin interés en toda la colección de invierno · Cambios gratis dur",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(31, 41, 55) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 0,
+        "y": -520,
+        "w": 1280,
+        "h": 1419.75
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": true,
+      "href": null
+    },
+    {
+      "i": 20,
+      "tag": "A",
+      "id": "",
+      "className": "marca",
+      "type": "",
+      "text": "MiniModa",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(15, 118, 110) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 24,
+        "y": 50,
+        "w": 107.40625,
+        "h": 36
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": "https://simonethg.github.io/minimoda-test/practicas/clase-07/kit/#"
+    },
+    {
+      "i": 21,
+      "tag": "A",
+      "id": "",
+      "className": "",
+      "type": "",
+      "text": "Bebés",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(31, 41, 55) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 553.140625,
+        "y": 56,
+        "w": 43.9375,
+        "h": 24
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": "https://simonethg.github.io/minimoda-test/practicas/clase-07/kit/#"
+    },
+    {
+      "i": 22,
+      "tag": "A",
+      "id": "",
+      "className": "",
+      "type": "",
+      "text": "Niñas",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(31, 41, 55) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 617.078125,
+        "y": 56,
+        "w": 40.03125,
+        "h": 24
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": "https://simonethg.github.io/minimoda-test/practicas/clase-07/kit/#"
+    },
+    {
+      "i": 23,
+      "tag": "A",
+      "id": "",
+      "className": "",
+      "type": "",
+      "text": "Niños",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(31, 41, 55) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 677.109375,
+        "y": 56,
+        "w": 40.5625,
+        "h": 24
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": "https://simonethg.github.io/minimoda-test/practicas/clase-07/kit/#"
+    },
+    {
+      "i": 24,
+      "tag": "A",
+      "id": "",
+      "className": "",
+      "type": "",
+      "text": "Ofertas",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(31, 41, 55) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 737.671875,
+        "y": 56,
+        "w": 52.59375,
+        "h": 24
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": "https://simonethg.github.io/minimoda-test/practicas/clase-07/kit/#"
+    },
+    {
+      "i": 25,
+      "tag": "BUTTON",
+      "id": "",
+      "className": "icono-carrito",
+      "type": "button",
+      "text": "",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(0, 0, 0) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 1212,
+        "y": 46,
+        "w": 44,
+        "h": 44
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": null
+    },
+    {
+      "i": 26,
+      "tag": "BUTTON",
+      "id": "",
+      "className": "talle",
+      "type": "button",
+      "text": "2",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(0, 0, 0) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 702.359375,
+        "y": 357.390625,
+        "w": 18,
+        "h": 18
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": null
+    },
+    {
+      "i": 27,
+      "tag": "BUTTON",
+      "id": "",
+      "className": "talle",
+      "type": "button",
+      "text": "4",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(0, 0, 0) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 720.359375,
+        "y": 357.390625,
+        "w": 18,
+        "h": 18
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": null
+    },
+    {
+      "i": 28,
+      "tag": "BUTTON",
+      "id": "",
+      "className": "talle",
+      "type": "button",
+      "text": "6",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(255, 255, 255) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 738.359375,
+        "y": 357.390625,
+        "w": 18,
+        "h": 18
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": null
+    },
+    {
+      "i": 29,
+      "tag": "BUTTON",
+      "id": "",
+      "className": "talle",
+      "type": "button",
+      "text": "8",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(0, 0, 0) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 756.359375,
+        "y": 357.390625,
+        "w": 18,
+        "h": 18
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": null
+    },
+    {
+      "i": 30,
+      "tag": "BUTTON",
+      "id": "",
+      "className": "talle",
+      "type": "button",
+      "text": "10",
+      "ariaLabel": null,
+      "role": null,
+      "placeholder": null,
+      "outline": "rgb(0, 0, 0) none 3px",
+      "outlineWidth": "3px",
+      "boxShadow": "none",
+      "rect": {
+        "x": 774.359375,
+        "y": 357.390625,
+        "w": 18,
+        "h": 18
+      },
+      "cookiesVisible": true,
+      "cookiesRect": {
+        "x": 0,
+        "y": 780,
+        "w": 1280,
+        "h": 120
+      },
+      "hiddenByCookies": false,
+      "href": null
+    }
+  ],
+  "emailStep": {
+    "i": 16,
+    "tag": "INPUT",
+    "id": "email",
+    "className": "",
+    "type": "email",
+    "text": "",
+    "ariaLabel": null,
+    "role": null,
+    "placeholder": "Tu email",
+    "outline": "rgb(0, 0, 0) none 3px",
+    "outlineWidth": "3px",
+    "boxShadow": "none",
+    "rect": {
+      "x": 380,
+      "y": 822.25,
+      "w": 370.96875,
+      "h": 53.5
+    },
+    "cookiesVisible": true,
+    "cookiesRect": {
+      "x": 0,
+      "y": 780,
+      "w": 1280,
+      "h": 120
+    },
+    "hiddenByCookies": true,
+    "href": null
+  },
+  "comprar": {
+    "tag": "DIV",
+    "tabindex": null,
+    "role": null,
+    "onclick": true
+  },
+  "axTargets": {
+    "cart": {
+      "tag": "BUTTON",
+      "id": "",
+      "ariaLabel": null,
+      "ariaLabelledby": null,
+      "alt": null,
+      "title": null,
+      "role": null,
+      "type": "button",
+      "placeholder": null,
+      "nameAttr": null,
+      "forLabel": null,
+      "wrappingLabel": null,
+      "text": "",
+      "hasSvg": true
+    },
+    "mainImg": {
+      "tag": "IMG",
+      "id": "",
+      "ariaLabel": null,
+      "ariaLabelledby": null,
+      "alt": null,
+      "title": null,
+      "role": null,
+      "placeholder": null,
+      "nameAttr": null,
+      "forLabel": null,
+      "wrappingLabel": null,
+      "text": "",
+      "hasSvg": false
+    },
+    "thumb": {
+      "tag": "IMG",
+      "id": "",
+      "ariaLabel": null,
+      "ariaLabelledby": null,
+      "alt": "IMG_2041.jpg",
+      "title": null,
+      "role": null,
+      "placeholder": null,
+      "nameAttr": null,
+      "forLabel": null,
+      "wrappingLabel": null,
+      "text": "",
+      "hasSvg": false
+    },
+    "add": {
+      "tag": "BUTTON",
+      "id": "agregar",
+      "ariaLabel": "btn-primary",
+      "ariaLabelledby": null,
+      "alt": null,
+      "title": null,
+      "role": null,
+      "type": "button",
+      "placeholder": null,
+      "nameAttr": null,
+      "wrappingLabel": null,
+      "text": "Agregar al carrito",
+      "hasSvg": false
+    },
+    "email": {
+      "tag": "INPUT",
+      "id": "email",
+      "ariaLabel": null,
+      "ariaLabelledby": null,
+      "alt": null,
+      "title": null,
+      "role": null,
+      "type": "email",
+      "placeholder": "Tu email",
+      "nameAttr": null,
+      "wrappingLabel": null,
+      "text": "",
+      "hasSvg": false
+    }
+  },
+  "v1_375": {
+    "title": "Campera polar infantil · MiniModa (página de práctica)",
+    "addDisplay": "block",
+    "addVisibility": "visible",
+    "addW": 185.203125,
+    "addH": 53.5,
+    "banner": null,
+    "viewport": {
+      "w": 637,
+      "h": 1378,
+      "scrollW": 637,
+      "scrollH": 1665
+    },
+    "tableRect": {
+      "x": 16,
+      "y": 1284.390625,
+      "w": 620,
+      "h": 206
+    },
+    "overflowX": false
+  },
+  "v2_375": {
+    "title": "Campera polar infantil · MiniModa (página de práctica · versión 2)",
+    "addDisplay": "none",
+    "addVisibility": "visible",
+    "addW": 0,
+    "addH": 0,
+    "banner": {
+      "text": "Envío gratis",
+      "display": "block",
+      "rect": {}
+    },
+    "viewport": {
+      "w": 637,
+      "h": 1378,
+      "scrollW": 637,
+      "scrollH": 1599
+    },
+    "tableRect": {
+      "x": 16,
+      "y": 1218.890625,
+      "w": 620,
+      "h": 206
+    },
+    "overflowX": false
+  },
+  "log": [
+    "CONFIRM_LH {\"htmlLang\":null,\"mainImgAlt\":null,\"mainImgHasAlt\":false,\"thumbAlt\":\"IMG_2041.jpg\",\"cartAria\":null,\"cartText\":\"\",\"cartAriaLabelledby\":null,\"addText\":\"Agregar al carrito\",\"addAria\":\"btn-primary\",\"offerColor\":\"rgb(153, 153, 153)\",\"offerBg\":\"rgba(0, 0, 0, 0)\",\"offerContrast\":7.3709355625018365,\"offerFontSize\":\"28px\",\"offerFontWeight\":\"600\",\"sizes\":[{\"text\":\"2\",\"w\":18,\"h\":18},{\"text\":\"4\",\"w\":18,\"h\":18},{\"text\":\"6\",\"w\":18,\"h\":18},{\"text\":\"8\",\"w\":18,\"h\":18},{\"text\":\"10\",\"w\":18,\"h\":18},{\"text\":\"12\",\"w\":18,\"h\":18}]}",
+    "TAB 1 A  marca MiniModa outline=rgb(15, 118, 110) none 3px hiddenByCookies=false",
+    "TAB 2 A   Bebés outline=rgb(31, 41, 55) none 3px hiddenByCookies=false",
+    "TAB 3 A   Niñas outline=rgb(31, 41, 55) none 3px hiddenByCookies=false",
+    "TAB 4 A   Niños outline=rgb(31, 41, 55) none 3px hiddenByCookies=false",
+    "TAB 5 A   Ofertas outline=rgb(31, 41, 55) none 3px hiddenByCookies=false",
+    "TAB 6 BUTTON  icono-carrito  outline=rgb(0, 0, 0) none 3px hiddenByCookies=false",
+    "TAB 7 BUTTON  talle 2 outline=rgb(0, 0, 0) none 3px hiddenByCookies=false",
+    "TAB 8 BUTTON  talle 4 outline=rgb(0, 0, 0) none 3px hiddenByCookies=false",
+    "TAB 9 BUTTON  talle 6 outline=rgb(255, 255, 255) none 3px hiddenByCookies=false",
+    "TAB 10 BUTTON  talle 8 outline=rgb(0, 0, 0) none 3px hiddenByCookies=false",
+    "TAB 11 BUTTON  talle 10 outline=rgb(0, 0, 0) none 3px hiddenByCookies=false",
+    "TAB 12 BUTTON  talle 12 outline=rgb(0, 0, 0) none 3px hiddenByCookies=false",
+    "TAB 13 BUTTON abrir-guia link-guia Guía de talles outline=rgb(15, 118, 110) none 3px hiddenByCookies=false",
+    "TAB 14 INPUT cant   outline=rgb(0, 0, 0) none 3px hiddenByCookies=false",
+    "TAB 15 BUTTON agregar btn btn-primario Agregar al carrito outline=rgb(255, 255, 255) none 3px hiddenByCookies=false",
+    "TAB 16 INPUT email   outline=rgb(0, 0, 0) none 3px hiddenByCookies=true",
+    "TAB 17 BUTTON  btn btn-primario Suscribirme outline=rgb(255, 255, 255) none 3px hiddenByCookies=true",
+    "TAB 18 BUTTON aceptar-cookies  Aceptar outline=rgb(31, 41, 55) none 3px hiddenByCookies=true",
+    "TAB 19 BODY   Hasta 3 cuotas sin interés en toda la colección de invierno · Cambios gratis dur outline=rgb(31, 41, 55) none 3px hiddenByCookies=true",
+    "TAB 20 A  marca MiniModa outline=rgb(15, 118, 110) none 3px hiddenByCookies=false",
+    "TAB 21 A   Bebés outline=rgb(31, 41, 55) none 3px hiddenByCookies=false",
+    "TAB 22 A   Niñas outline=rgb(31, 41, 55) none 3px hiddenByCookies=false",
+    "TAB 23 A   Niños outline=rgb(31, 41, 55) none 3px hiddenByCookies=false",
+    "TAB 24 A   Ofertas outline=rgb(31, 41, 55) none 3px hiddenByCookies=false",
+    "TAB 25 BUTTON  icono-carrito  outline=rgb(0, 0, 0) none 3px hiddenByCookies=false",
+    "TAB 26 BUTTON  talle 2 outline=rgb(0, 0, 0) none 3px hiddenByCookies=false",
+    "TAB 27 BUTTON  talle 4 outline=rgb(0, 0, 0) none 3px hiddenByCookies=false",
+    "TAB 28 BUTTON  talle 6 outline=rgb(255, 255, 255) none 3px hiddenByCookies=false",
+    "TAB 29 BUTTON  talle 8 outline=rgb(0, 0, 0) none 3px hiddenByCookies=false",
+    "TAB 30 BUTTON  talle 10 outline=rgb(0, 0, 0) none 3px hiddenByCookies=false",
+    "EMAIL_TAB {\"i\":16,\"tag\":\"INPUT\",\"id\":\"email\",\"className\":\"\",\"type\":\"email\",\"text\":\"\",\"ariaLabel\":null,\"role\":null,\"placeholder\":\"Tu email\",\"outline\":\"rgb(0, 0, 0) none 3px\",\"outlineWidth\":\"3px\",\"boxShadow\":\"none\",\"rect\":{\"x\":380,\"y\":822.25,\"w\":370.96875,\"h\":53.5},\"cookiesVisible\":true,\"cookiesRect\":{\"x\":0,\"y\":780,\"w\":1280,\"h\":120},\"hiddenByCookies\":true,\"href\":null}",
+    "SHOT email+cookies {\"tag\":\"INPUT\",\"id\":\"email\",\"className\":\"\",\"type\":\"email\",\"text\":\"\",\"ariaLabel\":null,\"role\":null,\"placeholder\":\"Tu email\",\"outline\":\"rgb(0, 0, 0) none 3px\",\"outlineWidth\":\"3px\",\"boxShadow\":\"none\",\"rect\":{\"x\":380,\"y\":822.25,\"w\":370.96875,\"h\":53.5},\"cookiesVisible\":true,\"cookiesRect\":{\"x\":0,\"y\":780,\"w\":1280,\"h\":120},\"hiddenByCookies\":true,\"href\":null}",
+    "GUIA opened via Enter true",
+    "GUIA after Esc true",
+    "TAB_WHILE_MODAL [{\"id\":\"cant\",\"tag\":\"INPUT\",\"cls\":\"\",\"text\":\"\"},{\"id\":\"agregar\",\"tag\":\"BUTTON\",\"cls\":\"btn btn-primario\",\"text\":\"Agregar al carrito\"},{\"id\":\"email\",\"tag\":\"INPUT\",\"cls\":\"\",\"text\":\"\"},{\"id\":\"\",\"tag\":\"BUTTON\",\"cls\":\"btn btn-primario\",\"text\":\"Suscribirme\"},{\"id\":\"aceptar-cookies\",\"tag\":\"BUTTON\",\"cls\":\"\",\"text\":\"Aceptar\"},{\"id\":\"cerrar-guia\",\"tag\":\"BUTTON\",\"cls\":\"cerrar\",\"text\":\"×\"},{\"id\":\"\",\"tag\":\"BODY\",\"cls\":\"\",\"text\":\"Hasta 3 cuotas sin interés en toda la colección de invierno · Cambios gratis dur\"},{\"id\":\"\",\"tag\":\"A\",\"cls\":\"marca\",\"text\":\"MiniModa\"},{\"id\":\"\",\"tag\":\"A\",\"cls\":\"\",\"text\":\"Bebés\"},{\"id\":\"\",\"tag\":\"A\",\"cls\":\"\",\"text\":\"Niñas\"},{\"id\":\"\",\"tag\":\"A\",\"cls\":\"\",\"text\":\"Niños\"},{\"id\":\"\",\"tag\":\"A\",\"cls\":\"\",\"text\":\"Ofertas\"},{\"id\":\"\",\"tag\":\"BUTTON\",\"cls\":\"icono-carrito\",\"text\":\"\"},{\"id\":\"\",\"tag\":\"BUTTON\",\"cls\":\"talle\",\"text\":\"2\"},{\"id\":\"\",\"tag\":\"BUTTON\",\"cls\":\"talle\",\"text\":\"4\"}]",
+    "CLOSE_REACHABLE_BY_TAB true",
+    "GUIA after trying close false",
+    "OPENED_GUIA true",
+    "COMPRAR_AHORA {\"tag\":\"DIV\",\"tabindex\":null,\"role\":null,\"onclick\":true}",
+    "COMPRAR_IN_TAB_ORDER false",
+    "AX_INTERESTING_COUNT 31",
+    "AX_TARGETS {\"cart\":{\"tag\":\"BUTTON\",\"id\":\"\",\"ariaLabel\":null,\"ariaLabelledby\":null,\"alt\":null,\"title\":null,\"role\":null,\"type\":\"button\",\"placeholder\":null,\"nameAttr\":null,\"forLabel\":null,\"wrappingLabel\":null,\"text\":\"\",\"hasSvg\":true},\"mainImg\":{\"tag\":\"IMG\",\"id\":\"\",\"ariaLabel\":null,\"ariaLabelledby\":null,\"alt\":null,\"title\":null,\"role\":null,\"placeholder\":null,\"nameAttr\":null,\"forLabel\":null,\"wrappingLabel\":null,\"text\":\"\",\"hasSvg\":false},\"thumb\":{\"tag\":\"IMG\",\"id\":\"\",\"ariaLabel\":null,\"ariaLabelledby\":null,\"alt\":\"IMG_2041.jpg\",\"title\":null,\"role\":null,\"placeholder\":null,\"nameAttr\":null,\"forLabel\":null,\"wrappingLabel\":null,\"text\":\"\",\"hasSvg\":false},\"add\":{\"tag\":\"BUTTON\",\"id\":\"agregar\",\"ariaLabel\":\"btn-primary\",\"ariaLabelledby\":null,\"alt\":null,\"title\":null,\"role\":null,\"type\":\"button\",\"placeholder\":null,\"nameAttr\":null,\"wrappingLabel\":null,\"text\":\"Agregar al carrito\",\"hasSvg\":false},\"email\":{\"tag\":\"INPUT\",\"id\":\"email\",\"ariaLabel\":null,\"ariaLabelledby\":null,\"alt\":null,\"title\":null,\"role\":null,\"type\":\"email\",\"placeholder\":\"Tu email\",\"nameAttr\":null,\"wrappingLabel\":null,\"text\":\"\",\"hasSvg\":false}}",
+    "V1_375 {\"title\":\"Campera polar infantil · MiniModa (página de práctica)\",\"addDisplay\":\"block\",\"addVisibility\":\"visible\",\"addW\":185.203125,\"addH\":53.5,\"banner\":null,\"viewport\":{\"w\":637,\"h\":1378,\"scrollW\":637,\"scrollH\":1665},\"tableRect\":{\"x\":16,\"y\":1284.390625,\"w\":620,\"h\":206},\"overflowX\":false}",
+    "V2_375 {\"title\":\"Campera polar infantil · MiniModa (página de práctica · versión 2)\",\"addDisplay\":\"none\",\"addVisibility\":\"visible\",\"addW\":0,\"addH\":0,\"banner\":{\"text\":\"Envío gratis\",\"display\":\"block\",\"rect\":{}},\"viewport\":{\"w\":637,\"h\":1378,\"scrollW\":637,\"scrollH\":1599},\"tableRect\":{\"x\":16,\"y\":1218.890625,\"w\":620,\"h\":206},\"overflowX\":false}",
+    "ZOOM_V1 {\"scrollW\":1288,\"innerW\":1280,\"overflowX\":true,\"addVisible\":true}",
+    "ZOOM_V2 {\"scrollW\":1288,\"innerW\":1280,\"overflowX\":true,\"addVisible\":true}"
+  ]
+}

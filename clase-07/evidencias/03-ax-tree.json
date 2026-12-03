@@ -1,0 +1,1371 @@
+{
+  "interesting": [
+    {
+      "role": "RootWebArea",
+      "name": "Campera polar infantil · MiniModa (página de práctica)",
+      "tag": "RootWebArea",
+      "children": 1
+    },
+    {
+      "role": "link",
+      "name": "MiniModa",
+      "tag": "link",
+      "children": 1
+    },
+    {
+      "role": "link",
+      "name": "Bebés",
+      "tag": "link",
+      "children": 1
+    },
+    {
+      "role": "link",
+      "name": "Niñas",
+      "tag": "link",
+      "children": 1
+    },
+    {
+      "role": "link",
+      "name": "Niños",
+      "tag": "link",
+      "children": 1
+    },
+    {
+      "role": "link",
+      "name": "Ofertas",
+      "tag": "link",
+      "children": 1
+    },
+    {
+      "role": "button",
+      "name": "",
+      "tag": "button",
+      "children": 1
+    },
+    {
+      "role": "image",
+      "name": "",
+      "tag": "image",
+      "children": 0
+    },
+    {
+      "role": "StaticText",
+      "name": "Inicio › Niños › Abrigos › Campera polar infantil",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Inicio › Niños › Abrigos › Campera polar infantil",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "image",
+      "name": "",
+      "tag": "image",
+      "children": 0
+    },
+    {
+      "role": "image",
+      "name": "IMG_2041.jpg",
+      "tag": "image",
+      "children": 0
+    },
+    {
+      "role": "heading",
+      "name": "Campera polar infantil",
+      "tag": "heading",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Campera polar infantil",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Campera polar infantil",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "button",
+      "name": "2",
+      "tag": "button",
+      "children": 1
+    },
+    {
+      "role": "button",
+      "name": "4",
+      "tag": "button",
+      "children": 1
+    },
+    {
+      "role": "button",
+      "name": "6",
+      "tag": "button",
+      "children": 1
+    },
+    {
+      "role": "button",
+      "name": "8",
+      "tag": "button",
+      "children": 1
+    },
+    {
+      "role": "button",
+      "name": "10",
+      "tag": "button",
+      "children": 1
+    },
+    {
+      "role": "button",
+      "name": "12",
+      "tag": "button",
+      "children": 1
+    },
+    {
+      "role": "button",
+      "name": "Guía de talles",
+      "tag": "button",
+      "children": 1
+    },
+    {
+      "role": "spinbutton",
+      "name": "Cantidad",
+      "value": 1,
+      "tag": "spinbutton",
+      "children": 1
+    },
+    {
+      "role": "button",
+      "name": "btn-primary",
+      "tag": "button",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Agregar al carrito",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Agregar al carrito",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "StaticText",
+      "name": "Campera de polar suave, con cierre y bolsillos. Ideal para días fríos y para usar debajo de una campera de lluvia.",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Campera de polar suave, con cierre y bolsillos. Ideal para días fríos y para usar debajo de una campera de lluvia.",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "textbox",
+      "name": "Tu email",
+      "tag": "textbox",
+      "children": 2
+    },
+    {
+      "role": "button",
+      "name": "Suscribirme",
+      "tag": "button",
+      "children": 1
+    },
+    {
+      "role": "button",
+      "name": "Aceptar",
+      "tag": "button",
+      "children": 1
+    }
+  ],
+  "all": [
+    {
+      "role": "RootWebArea",
+      "name": "Campera polar infantil · MiniModa (página de práctica)",
+      "tag": "RootWebArea",
+      "children": 1
+    },
+    {
+      "role": "none",
+      "tag": "none",
+      "children": 1
+    },
+    {
+      "role": "none",
+      "tag": "none",
+      "children": 5
+    },
+    {
+      "role": "generic",
+      "name": "",
+      "tag": "generic",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Hasta 3 cuotas sin interés en toda la colección de invierno · Cambios gratis durante 30 días · Envíos a todo el país",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Hasta 3 cuotas sin interés en toda la colección de invierno · Cambios gratis durante 30 días · Envíos a todo el país",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "banner",
+      "name": "",
+      "tag": "banner",
+      "children": 3
+    },
+    {
+      "role": "link",
+      "name": "MiniModa",
+      "tag": "link",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "MiniModa",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "MiniModa",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "navigation",
+      "name": "",
+      "tag": "navigation",
+      "children": 4
+    },
+    {
+      "role": "link",
+      "name": "Bebés",
+      "tag": "link",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Bebés",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Bebés",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "link",
+      "name": "Niñas",
+      "tag": "link",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Niñas",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Niñas",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "link",
+      "name": "Niños",
+      "tag": "link",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Niños",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Niños",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "link",
+      "name": "Ofertas",
+      "tag": "link",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Ofertas",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Ofertas",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "button",
+      "name": "",
+      "tag": "button",
+      "children": 1
+    },
+    {
+      "role": "image",
+      "name": "",
+      "tag": "image",
+      "children": 0
+    },
+    {
+      "role": "main",
+      "name": "",
+      "tag": "main",
+      "children": 6
+    },
+    {
+      "role": "paragraph",
+      "name": "",
+      "tag": "paragraph",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Inicio › Niños › Abrigos › Campera polar infantil",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Inicio › Niños › Abrigos › Campera polar infantil",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "none",
+      "tag": "none",
+      "children": 2
+    },
+    {
+      "role": "generic",
+      "name": "",
+      "tag": "generic",
+      "children": 2
+    },
+    {
+      "role": "image",
+      "name": "",
+      "tag": "image",
+      "children": 0
+    },
+    {
+      "role": "image",
+      "name": "IMG_2041.jpg",
+      "tag": "image",
+      "children": 0
+    },
+    {
+      "role": "none",
+      "tag": "none",
+      "children": 8
+    },
+    {
+      "role": "heading",
+      "name": "Campera polar infantil",
+      "tag": "heading",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Campera polar infantil",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Campera polar infantil",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "generic",
+      "name": "",
+      "tag": "generic",
+      "children": 2
+    },
+    {
+      "role": "StaticText",
+      "name": "$ 42.000",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "$ 42.000",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "StaticText",
+      "name": "$ 31.500",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "$ 31.500",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "paragraph",
+      "name": "",
+      "tag": "paragraph",
+      "children": 2
+    },
+    {
+      "role": "StaticText",
+      "name": "Quedan 3 unidades · actualizado a las ",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Quedan 3 unidades · actualizado a las ",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "generic",
+      "name": "",
+      "tag": "generic",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "21:06",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "21:06",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "paragraph",
+      "name": "",
+      "tag": "paragraph",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Talle",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Talle",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "none",
+      "tag": "none",
+      "children": 6
+    },
+    {
+      "role": "button",
+      "name": "2",
+      "tag": "button",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "2",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "2",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "button",
+      "name": "4",
+      "tag": "button",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "4",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "4",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "button",
+      "name": "6",
+      "tag": "button",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "6",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "6",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "button",
+      "name": "8",
+      "tag": "button",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "8",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "8",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "button",
+      "name": "10",
+      "tag": "button",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "10",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "10",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "button",
+      "name": "12",
+      "tag": "button",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "12",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "12",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "button",
+      "name": "Guía de talles",
+      "tag": "button",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Guía de talles",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Guía de talles",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "none",
+      "tag": "none",
+      "children": 2
+    },
+    {
+      "role": "LabelText",
+      "name": "",
+      "tag": "LabelText",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Cantidad",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Cantidad",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "spinbutton",
+      "name": "Cantidad",
+      "value": 1,
+      "tag": "spinbutton",
+      "children": 1
+    },
+    {
+      "role": "none",
+      "tag": "none",
+      "children": 1
+    },
+    {
+      "role": "generic",
+      "name": "",
+      "tag": "generic",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "1",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "1",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "none",
+      "tag": "none",
+      "children": 2
+    },
+    {
+      "role": "button",
+      "name": "btn-primary",
+      "tag": "button",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Agregar al carrito",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Agregar al carrito",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "generic",
+      "name": "",
+      "tag": "generic",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Comprar ahora",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Comprar ahora",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "heading",
+      "name": "Descripción",
+      "tag": "heading",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Descripción",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Descripción",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "paragraph",
+      "name": "",
+      "tag": "paragraph",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Campera de polar suave, con cierre y bolsillos. Ideal para días fríos y para usar debajo de una campera de lluvia.",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Campera de polar suave, con cierre y bolsillos. Ideal para días fríos y para usar debajo de una campera de lluvia.",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "heading",
+      "name": "Tabla de talles",
+      "tag": "heading",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Tabla de talles",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Tabla de talles",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "table",
+      "name": "",
+      "tag": "table",
+      "children": 1
+    },
+    {
+      "role": "none",
+      "tag": "none",
+      "children": 5
+    },
+    {
+      "role": "row",
+      "name": "",
+      "tag": "row",
+      "children": 5
+    },
+    {
+      "role": "columnheader",
+      "name": "Talle",
+      "tag": "columnheader",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Talle",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Talle",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "columnheader",
+      "name": "Edad",
+      "tag": "columnheader",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Edad",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Edad",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "columnheader",
+      "name": "Altura (cm)",
+      "tag": "columnheader",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Altura (cm)",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Altura (cm)",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "columnheader",
+      "name": "Pecho (cm)",
+      "tag": "columnheader",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Pecho (cm)",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Pecho (cm)",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "columnheader",
+      "name": "Largo de manga (cm)",
+      "tag": "columnheader",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Largo de manga (cm)",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Largo de manga (cm)",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "row",
+      "name": "",
+      "tag": "row",
+      "children": 5
+    },
+    {
+      "role": "cell",
+      "name": "2",
+      "tag": "cell",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "2",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "2",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "cell",
+      "name": "2 años",
+      "tag": "cell",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "2 años",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "2 años",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "cell",
+      "name": "86–92",
+      "tag": "cell",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "86–92",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "86–92",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "cell",
+      "name": "54",
+      "tag": "cell",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "54",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "54",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "cell",
+      "name": "30",
+      "tag": "cell",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "30",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "30",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "row",
+      "name": "",
+      "tag": "row",
+      "children": 5
+    },
+    {
+      "role": "cell",
+      "name": "4",
+      "tag": "cell",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "4",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "4",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "cell",
+      "name": "4 años",
+      "tag": "cell",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "4 años",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "4 años",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "cell",
+      "name": "98–104",
+      "tag": "cell",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "98–104",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "98–104",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "cell",
+      "name": "58",
+      "tag": "cell",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "58",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "58",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "cell",
+      "name": "34",
+      "tag": "cell",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "34",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "34",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "row",
+      "name": "",
+      "tag": "row",
+      "children": 5
+    },
+    {
+      "role": "cell",
+      "name": "6",
+      "tag": "cell",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "6",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "6",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "cell",
+      "name": "6 años",
+      "tag": "cell",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "6 años",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "6 años",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "cell",
+      "name": "110–116",
+      "tag": "cell",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "110–116",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "110–116",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "cell",
+      "name": "62",
+      "tag": "cell",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "62",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "62",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "cell",
+      "name": "38",
+      "tag": "cell",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "38",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "38",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "row",
+      "name": "",
+      "tag": "row",
+      "children": 5
+    },
+    {
+      "role": "cell",
+      "name": "8",
+      "tag": "cell",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "8",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "8",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "cell",
+      "name": "8 años",
+      "tag": "cell",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "8 años",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "8 años",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "cell",
+      "name": "122–128",
+      "tag": "cell",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "122–128",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "122–128",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "cell",
+      "name": "66",
+      "tag": "cell",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "66",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "66",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "cell",
+      "name": "42",
+      "tag": "cell",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "42",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "42",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "generic",
+      "name": "",
+      "tag": "generic",
+      "children": 2
+    },
+    {
+      "role": "heading",
+      "name": "Recibí ofertas",
+      "tag": "heading",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Recibí ofertas",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Recibí ofertas",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "form",
+      "name": "",
+      "tag": "form",
+      "children": 2
+    },
+    {
+      "role": "textbox",
+      "name": "Tu email",
+      "tag": "textbox",
+      "children": 2
+    },
+    {
+      "role": "none",
+      "tag": "none",
+      "children": 0
+    },
+    {
+      "role": "generic",
+      "name": "",
+      "tag": "generic",
+      "children": 0
+    },
+    {
+      "role": "button",
+      "name": "Suscribirme",
+      "tag": "button",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Suscribirme",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Suscribirme",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "generic",
+      "name": "",
+      "tag": "generic",
+      "children": 2
+    },
+    {
+      "role": "none",
+      "tag": "none",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Usamos cookies para mejorar tu experiencia.",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Usamos cookies para mejorar tu experiencia.",
+      "tag": "InlineTextBox",
+      "children": 0
+    },
+    {
+      "role": "button",
+      "name": "Aceptar",
+      "tag": "button",
+      "children": 1
+    },
+    {
+      "role": "StaticText",
+      "name": "Aceptar",
+      "tag": "StaticText",
+      "children": 1
+    },
+    {
+      "role": "InlineTextBox",
+      "name": "Aceptar",
+      "tag": "InlineTextBox",
+      "children": 0
+    }
+  ]
+}

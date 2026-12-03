@@ -1,0 +1,7 @@
+=== comando permitido ===
+{"permission":"allow"}
+=== Shell con test.skip ===
+{"permission":"deny","user_message":"No saltees tests para conseguir verde.","agent_message":"No saltees tests para conseguir verde."}
+=== Write con test.skip en tests/ ===
+{"permission":"deny","user_message":"No saltees tests para conseguir verde.","agent_message":"No saltees tests para conseguir verde."}
+OK: el hook permite lo normal y deniega test.skip

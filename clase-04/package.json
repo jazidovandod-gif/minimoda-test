@@ -1,0 +1,13 @@
+{
+  "name": "clase-04-checkout",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "test": "playwright test",
+    "test:pago": "playwright test tests/pago.spec.ts",
+    "hook:deny-demo": "node scripts/demo-hook-deny.cjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1"
+  }
+}

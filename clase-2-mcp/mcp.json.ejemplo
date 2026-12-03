@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "casos-de-prueba": {
+      "command": "node",
+      "args": [
+        "clase-2-mcp/mcp-casos-de-prueba/server.mjs"
+      ],
+      "env": {
+        "CASOS_DIR": "clase-2-mcp/casos"
+      }
+    },
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest"
+      ]
+    }
+  }
+}

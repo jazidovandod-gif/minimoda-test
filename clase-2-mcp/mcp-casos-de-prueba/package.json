@@ -1,0 +1,10 @@
+{
+  "name": "mcp-casos-de-prueba",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MCP propio que genera casos de prueba de MiniModa",
+  "bin": {
+    "mcp-casos-de-prueba": "./server.mjs"
+  }
+}

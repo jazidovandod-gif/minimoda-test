@@ -1,0 +1,16 @@
+
+Running 2 tests using 1 worker
+
+(node:2775026) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:2775026) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [chromium] › tests/pago.spec.ts:30:5 › PAGO-01: compra válida muestra Compra confirmada y número de orden (2.8s)
+  ✓  2 [chromium] › tests/pago.spec.ts:40:5 › PAGO-0X: CVV 12 muestra que el CVV debe tener 3 o 4 dígitos (2.3s)
+
+  2 passed (5.7s)
+
+To open last HTML report run:
+
+  npx playwright show-report
+

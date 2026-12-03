@@ -1,0 +1,119 @@
+→ {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "initialize",
+  "params": {
+    "protocolVersion": "2024-11-05",
+    "capabilities": {},
+    "clientInfo": {
+      "name": "demo-clase2",
+      "version": "1.0"
+    }
+  }
+}
+← {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "protocolVersion": "2024-11-05",
+    "capabilities": {
+      "tools": {}
+    },
+    "serverInfo": {
+      "name": "casos-de-prueba",
+      "version": "1.0.0"
+    }
+  }
+}
+→ {
+  "jsonrpc": "2.0",
+  "method": "notifications/initialized"
+}
+→ {
+  "jsonrpc": "2.0",
+  "id": 2,
+  "method": "tools/list",
+  "params": {}
+}
+← {
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "tools": [
+      {
+        "name": "listar_flujos",
+        "description": "Lista los flujos de MiniModa para los que este MCP puede generar casos de prueba.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {},
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "generar_casos",
+        "description": "Genera archivos Markdown de casos de prueba de MiniModa en la carpeta casos/.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "flujo": {
+              "type": "string",
+              "description": "tienda, carrito, checkout, registro, o todos",
+              "enum": [
+                "tienda",
+                "carrito",
+                "checkout",
+                "registro",
+                "todos"
+              ]
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    ]
+  }
+}
+→ {
+  "jsonrpc": "2.0",
+  "id": 3,
+  "method": "tools/call",
+  "params": {
+    "name": "listar_flujos",
+    "arguments": {}
+  }
+}
+← {
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "[\n  {\n    \"id\": \"tienda\",\n    \"titulo\": \"Tienda\",\n    \"cantidad\": 2\n  },\n  {\n    \"id\": \"carrito\",\n    \"titulo\": \"Carrito\",\n    \"cantidad\": 2\n  },\n  {\n    \"id\": \"checkout\",\n    \"titulo\": \"Checkout\",\n    \"cantidad\": 2\n  },\n  {\n    \"id\": \"registro\",\n    \"titulo\": \"Registro\",\n    \"cantidad\": 1\n  }\n]"
+      }
+    ]
+  }
+}
+→ {
+  "jsonrpc": "2.0",
+  "id": 4,
+  "method": "tools/call",
+  "params": {
+    "name": "generar_casos",
+    "arguments": {
+      "flujo": "todos"
+    }
+  }
+}
+← {
+  "jsonrpc": "2.0",
+  "id": 4,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"casosDir\": \"/tmp/c24-obs/casos-mcp-session\",\n  \"cantidad\": 7,\n  \"archivos\": [\n    {\n      \"id\": \"MCP-TDA-01\",\n      \"archivo\": \"/tmp/c24-obs/casos-mcp-session/MCP-TDA-01.md\"\n    },\n    {\n      \"id\": \"MCP-TDA-02\",\n      \"archivo\": \"/tmp/c24-obs/casos-mcp-session/MCP-TDA-02.md\"\n    },\n    {\n      \"id\": \"MCP-CAR-01\",\n      \"archivo\": \"/tmp/c24-obs/casos-mcp-session/MCP-CAR-01.md\"\n    },\n    {\n      \"id\": \"MCP-CAR-02\",\n      \"archivo\": \"/tmp/c24-obs/casos-mcp-session/MCP-CAR-02.md\"\n    },\n    {\n      \"id\": \"MCP-CHK-01\",\n      \"archivo\": \"/tmp/c24-obs/casos-mcp-session/MCP-CHK-01.md\"\n    },\n    {\n      \"id\": \"MCP-CHK-02\",\n      \"archivo\": \"/tmp/c24-obs/casos-mcp-session/MCP-CHK-02.md\"\n    },\n    {\n      \"id\": \"MCP-REG-01\",\n      \"archivo\": \"/tmp/c24-obs/casos-mcp-session/MCP-REG-01.md\"\n    }\n  ],\n  \"indice\": \"/tmp/c24-obs/casos-mcp-session/README.md\"\n}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+---
+description: Reglas de la práctica de checkout (Clase 4).
+alwaysApply: true
+---
+
+Seguí `AGENTS.md` en la raíz del workspace y, para archivos de test, también `tests/AGENTS.md` o `clase-04/tests/AGENTS.md`.
+
+- Solo este repo y la demo pública de MiniModa, con datos sintéticos.
+- No uses `test.skip` ni `test.fixme`.
+- Después de editar tests, hay que correr Playwright en `clase-04/`.

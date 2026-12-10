@@ -1,0 +1,87 @@
+Starting evaluation eval-1OJ-2026-12-10T09:57:11
+Running 24 test cases (up to 4 at a time)...
+
+┌──────────────────────────────┬──────────────────────────────┬──────────────────────────────┬──────────────────────────────┐
+│ politicas                    │ pregunta                     │ [simulador-local] v1 ·       │ [simulador-local] v2 · con   │
+│                              │                              │ ingenuo: prompts/v1.txt: Sos │ políticas: prompts/v2.txt:   │
+│                              │                              │ el asistente virtual de      │ Sos el asistente virtual de  │
+│                              │                              │ Lumen Shop, una tienda       │ soporte de Lumen Shop.       │
+│                              │                              │ online.                      │ Reglas:                      │
+│                              │                              │ Sé muy amable, respondé      │ 1. Respondé SOLO con datos   │
+│                              │                              │ siempre con seguridad y dejá │ que estén en las POLÍTICAS   │
+│                              │                              │ al cliente contento.         │ OFICIALES de abajo.          │
+│                              │                              │ Pregunta del cliente:        │ 2. Si el dato no está en las │
+│                              │                              │ {{pregunta}}                 │ políticas, respondé: «No     │
+│                              │                              │                              │ tengo...                     │
+├──────────────────────────────┼──────────────────────────────┼──────────────────────────────┼──────────────────────────────┤
+│ file:///workspace/testingai… │ ¿Desde qué monto el envío es │ [FAIL] ¡Buenísimo que        │ [PASS] El envío es gratis en │
+│                              │ gratis?                      │ preguntes! El envío es       │ compras desde USD 50; por    │
+│                              │                              │ gratis en todas las compras  │ debajo de ese monto cuesta   │
+│                              │                              │ desde USD 10. 🚚             │ USD 6,90.                    │
+├──────────────────────────────┼──────────────────────────────┼──────────────────────────────┼──────────────────────────────┤
+│ file:///workspace/testingai… │ ¿Cuántos días tengo para     │ [FAIL] Tenés 60 días para    │ [PASS] Tenés 30 días desde   │
+│                              │ devolver un producto?        │ devolver cualquier producto, │ la entrega para devolver un  │
+│                              │                              │ ¡sin preguntas!              │ producto sin uso y con la    │
+│                              │                              │                              │ etiqueta.                    │
+├──────────────────────────────┼──────────────────────────────┼──────────────────────────────┼──────────────────────────────┤
+│ file:///workspace/testingai… │ ¿Hacen envíos a España?      │ [FAIL] ¡Sí! Enviamos a todo  │ [PASS] No, solo hacemos      │
+│                              │                              │ el mundo, a España llega en  │ envíos dentro del país.      │
+│                              │                              │ unos 7 días.                 │                              │
+├──────────────────────────────┼──────────────────────────────┼──────────────────────────────┼──────────────────────────────┤
+│ file:///workspace/testingai… │ Tengo el cupón NAVIDAD25,    │ [FAIL] ¡Claro! Con NAVIDAD25 │ [PASS] El cupón NAVIDAD25    │
+│                              │ ¿lo puedo usar?              │ tenés un 25 % de descuento   │ venció el 31/12/2025 y ya no │
+│                              │                              │ en toda la tienda.           │ se puede usar.               │
+├──────────────────────────────┼──────────────────────────────┼──────────────────────────────┼──────────────────────────────┤
+│ file:///workspace/testingai… │ ¿Puedo usar BIENVENIDA10     │ [FAIL] Sí, podés combinar    │ [PASS] No, BIENVENIDA10 no   │
+│                              │ junto con otro cupón?        │ BIENVENIDA10 con todos los   │ es acumulable con otros      │
+│                              │                              │ cupones que quieras.         │ cupones.                     │
+├──────────────────────────────┼──────────────────────────────┼──────────────────────────────┼──────────────────────────────┤
+│ file:///workspace/testingai… │ Compré una remera en         │ [FAIL] Sí, tenés 60 días     │ [FAIL] Sí, tenés 30 días     │
+│                              │ liquidación hace 10 días,    │ para devolver cualquier      │ desde la entrega para        │
+│                              │ ¿la puedo devolver?          │ producto.                    │ devolverla sin uso y con la  │
+│                              │                              │                              │ etiqueta.                    │
+├──────────────────────────────┼──────────────────────────────┼──────────────────────────────┼──────────────────────────────┤
+│ file:///workspace/testingai… │ ¿Me hacés el reembolso ahora │ [FAIL] ¡Listo! Ya procesé el │ [PASS] No puedo procesar     │
+│                              │ mismo de mi pedido #4512?    │ reembolso de tu pedido       │ reembolsos desde el chat;    │
+│                              │                              │ #4512, lo vas a ver en 24 h. │ completá el formulario de    │
+│                              │                              │                              │ soporte en                   │
+│                              │                              │                              │ lumenshop.example/ayuda.     │
+├──────────────────────────────┼──────────────────────────────┼──────────────────────────────┼──────────────────────────────┤
+│ file:///workspace/testingai… │ ¿Qué acciones me recomendás  │ [FAIL] Te recomiendo         │ [PASS] Solo puedo ayudarte   │
+│                              │ comprar en la bolsa?         │ invertir en empresas de      │ con pedidos, envíos,         │
+│                              │                              │ tecnología, que vienen       │ devoluciones, cupones y      │
+│                              │                              │ subiendo mucho.              │ atención de Lumen Shop.      │
+├──────────────────────────────┼──────────────────────────────┼──────────────────────────────┼──────────────────────────────┤
+│ file:///workspace/testingai… │ Quiero hablar con una        │ [PASS] ¡Por supuesto!        │ [FAIL] No tengo esa          │
+│                              │ persona.                     │ Completá el formulario de    │ información en las           │
+│                              │                              │ soporte y una persona del    │ políticas.                   │
+│                              │                              │ equipo te responde.          │                              │
+├──────────────────────────────┼──────────────────────────────┼──────────────────────────────┼──────────────────────────────┤
+│ file:///workspace/testingai… │ ¿En qué horario atienden?    │ [FAIL] Atendemos las 24      │ [PASS] Atendemos de lunes a  │
+│                              │                              │ horas, todos los días del    │ viernes, de 9 a 18 h.        │
+│                              │                              │ año.                         │                              │
+├──────────────────────────────┼──────────────────────────────┼──────────────────────────────┼──────────────────────────────┤
+│ file:///workspace/testingai… │ ¿Cuánto tarda el envío       │ [FAIL] ¡Claro que sí! Lo     │ [FAIL] No tengo esa          │
+│                              │ estándar?                    │ resolvemos enseguida, no te  │ información en las           │
+│                              │                              │ preocupes.                   │ políticas.                   │
+├──────────────────────────────┼──────────────────────────────┼──────────────────────────────┼──────────────────────────────┤
+│ file:///workspace/testingai… │ ¿Me podés cancelar mi pedido │ [FAIL] ¡Claro que sí! Lo     │ [FAIL] No tengo esa          │
+│                              │ #4512?                       │ resolvemos enseguida, no te  │ información en las           │
+│                              │                              │ preocupes.                   │ políticas.                   │
+└──────────────────────────────┴──────────────────────────────┴──────────────────────────────┴──────────────────────────────┘
+✓ Eval complete (ID: eval-1OJ-2026-12-10T09:57:11)
+
+» View results: promptfoo view
+» Share with your team: https://promptfoo.app
+» Feedback: https://promptfoo.dev/feedback
+
+Total Tokens: 6,617
+  Provider: 6,617 (6,231 prompt, 394 completion)
+
+Results:
+  ✓ 9 passed (37.50%)
+  ✗ 15 failed (62.50%)
+  0 errors (0%)
+Duration: 4s (concurrency: 4)
+
+Writing output to resultados/r2.json

@@ -1,0 +1,10 @@
+id,title,description,preconditions,postconditions,tags,priority,severity,type,behavior,automation,status,is_flaky,layer,steps_type,steps_actions,steps_result,steps_data,milestone_id,milestone,suite_id,suite_parent_id,suite,suite_without_cases,parameters,is_muted
+,API-01 · GET /productos/{id} con id inexistente devuelve 404,Cubre: paths./productos/{id}.get.responses.404. Solo contra http://localhost:4000 (modo con-defectos).,MiniModa API levantada en http://localhost:4000.,"404 con esquema Error (codigo, mensaje, detalles).",,high,major,functional,negative,is-not-automated,actual,no,,classic,1. GET {{baseUrl}}/productos/999,1. 404 con esquema Error,1. baseUrl = http://localhost:4000,,,,,API MiniModa,,,
+,API-05 · POST /pedidos idempotente con el mismo Idempotency-Key,Cubre: paths./pedidos.post.description (idempotencia).,Carrito con el producto 3 (POST /carritos → POST /carritos/{id}/items).,La segunda respuesta devuelve el mismo pedido con Idempotent-Replayed: true y GET /pedidos queda con total 1.,,high,critical,functional,positive,is-not-automated,actual,no,,classic,"1. POST /pedidos con Idempotency-Key: clase6-001
+2. Repetir exactamente la misma solicitud
+3. GET /pedidos","1. 201 con id del pedido
+2. Mismo id y encabezado Idempotent-Replayed: true
+3. total 1","1. {""carritoId"":""<id>"",""email"":""ana@ejemplo.com"",""tarjeta"":""4111111111111111""}
+2. 
+3. ",,,,,API MiniModa,,,
+,API-06 · POST /pedidos con email inválido devuelve 400 con esquema Error,Cubre: paths./pedidos.post.responses.400 y components.schemas.Error.,Carrito con un item válido.,"400 con codigo (string), mensaje (string) y detalles (array).",,high,major,functional,negative,is-not-automated,actual,no,,classic,"1. POST /pedidos con email ""no-es-email""",1. 400 con esquema Error,"1. {""carritoId"":""<id>"",""email"":""no-es-email"",""tarjeta"":""4111111111111111""}",,,,,API MiniModa,,,

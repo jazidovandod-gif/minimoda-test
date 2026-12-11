@@ -1,0 +1,35 @@
+meta {
+  name: CASO-05b · Idempotencia · POST /pedidos repetido (misma clave, mismo cuerpo)
+  type: http
+  seq: 9
+}
+
+post {
+  url: {{baseUrl}}/pedidos
+  body: json
+  auth: none
+}
+
+headers {
+  Idempotency-Key: clase6-001
+}
+
+body:json {
+  {
+    "carritoId": "{{carritoB}}",
+    "email": "ana@ejemplo.com",
+    "tarjeta": "4111111111111111"
+  }
+}
+
+tests {
+  // Contrato: paths./pedidos.post.description: "si llega otra vez la misma clave con el
+  // mismo cuerpo, devuelve el mismo pedido con el encabezado Idempotent-Replayed: true
+  // y no crea otro."
+  test("CASO-05b: devuelve el mismo pedido", function () {
+    expect(res.getBody().id).to.equal(bru.getVar("pedidoId"));
+  });
+  test("CASO-05b: encabezado Idempotent-Replayed: true", function () {
+    expect(String(res.getHeader("idempotent-replayed"))).to.equal("true");
+  });
+}

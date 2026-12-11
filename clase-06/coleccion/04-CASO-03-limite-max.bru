@@ -1,0 +1,28 @@
+meta {
+  name: CASO-03 · Valor límite · GET /productos?max=5600 incluye el producto de 5600
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/productos?max=5600
+  body: none
+  auth: none
+}
+
+params:query {
+  max: 5600
+}
+
+tests {
+  // Contrato: paths./productos.get.parameters[max]
+  // "Precio máximo, inclusive: devuelve los productos con precio menor o igual a max."
+  // El producto 3 (Gorrito de Lana Osito) cuesta 5600 (GET /productos/3).
+  test("CASO-03: 200", function () {
+    expect(res.getStatus()).to.equal(200);
+  });
+  test("CASO-03: max es inclusivo (incluye precio == 5600)", function () {
+    const ids = res.getBody().productos.map(p => p.id);
+    expect(ids).to.include(3);
+  });
+}

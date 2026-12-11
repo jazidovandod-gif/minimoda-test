@@ -1,0 +1,19 @@
+id,title,description,preconditions,postconditions,tags,priority,severity,type,behavior,automation,status,is_flaky,layer,steps_type,steps_actions,steps_result,steps_data,milestone_id,milestone,suite_id,suite_parent_id,suite,suite_without_cases,parameters,is_muted
+,Checkout: no se confirma una compra con el carrito vacío,"Cubre: bloqueo de compra con carrito vacío. Fuente del kit: criterios-aceptacion-sprint-14.pdf HIST-18, manual-de-uso.pdf §3 y CHANGELOG.md 0.9.1.",Sesión nueva en https://minimoda-navy.vercel.app con el carrito en 0.,Según HIST-18 / manual §3 / CHANGELOG 0.9.1: la compra no se confirma y se muestra un aviso de carrito vacío.,,high,critical,functional,negative,is-not-automated,actual,no,,classic,"1. Ir a /checkout
+2. Completar el formulario con datos sintéticos
+3. Clic en «Confirmar compra»","1. El resumen dice «Todavía no hay prendas en el carrito.» y subtotal $0
+2. Campos completos
+3. No se confirma la compra (según HIST-18)","1. 
+2. Nombre «QA Practica», dirección «Calle Falsa 123», email qa.practica@ejemplo.test, país Argentina, tarjeta de prueba de la lista «Aprueban», 12/28, CVV 123
+3. ",,,,,Clase 5 · Exploratorio MiniModa,,,
+,Checkout: envío gratis en Argentina por encima de $80.000,"Cubre: umbral de envío gratis. Fuente del kit: CHANGELOG.md 0.9.0, chat-lucas-dev.png y banner del sitio.",Carrito vacío en https://minimoda-navy.vercel.app.,Según CHANGELOG 0.9.0 y el chat de Lucas: envío $0 en Argentina con subtotal mayor a $80.000.,,high,major,functional,positive,is-not-automated,actual,no,,classic,"1. Agregar 4 unidades de Campera Rompeviento
+2. Ir a /checkout
+3. Elegir país Argentina","1. Subtotal $98.000
+2. Resumen visible
+3. Envío $0 (según CHANGELOG 0.9.0)","1. 4 × Campera Rompeviento ($24.500 c/u)
+2. 
+3. Argentina",,,,,Clase 5 · Exploratorio MiniModa,,,
+,Registro: contraseña de 6 caracteres se rechaza (mínimo 8),Cubre: largo mínimo de contraseña. Fuente del kit: manual-de-uso.pdf §4 (mínimo 8) frente a criterios HIST-12 (mínimo 6).,Estar en https://minimoda-navy.vercel.app/registro.,Según el manual §4: error «La contraseña debe tener al menos 8 caracteres.»,,medium,normal,functional,negative,is-not-automated,actual,no,,classic,"1. Completar el registro con una contraseña de 6 caracteres
+2. Clic en «Crear cuenta»","1. Formulario completo
+2. Error de mínimo 8 caracteres (según manual §4)","1. Nombre «Prueba QA», email qa.prueba+c5@ejemplo.test, contraseña Abc123, edad 20, país Bolivia, términos aceptados
+2. ",,,,,Clase 5 · Exploratorio MiniModa,,,

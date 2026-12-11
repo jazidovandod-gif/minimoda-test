@@ -1,0 +1,1356 @@
+FOOTER_AYUDA []
+PRODUCT_1_SNIP ["Saltar al contenido","Envío gratis desde $80.000 · 3 cuotas sin interés","miniModa","Inicio","Tienda","Créditos","Registro","Checkout","Bandeja","Idioma","ES","EN","PT","0","Todo","Bebé","Niña","Niño","Pre-teen","Inicio","/","Tienda","/","Body Manga Larga Estrellitas","Destacado","Bebé (0-2)","Body Manga Larga Estrellitas","Color: Azul · Talla: 6M","Talle","6M","$ 10.600 20% menos","$ 8.500","3 cuotas sin interés de $ 2.833","Stock: 12","Talle 6M. Cambios dentro de 30 días, con la prenda sin uso.","Agregar al carrito","Ver carrito","También te puede gustar","Bebé (0-2)","Enterito de Algodón Nubes"]
+STORAGE_AFTER_ADD {"localStorage":{},"sessionStorage":{},"keysLS":[],"keysSS":[]}
+CART_TEXT Saltar al contenido
+
+Envío gratis desde $80.000 · 3 cuotas sin interés
+
+miniModa
+Inicio
+Tienda
+Créditos
+Registro
+Checkout
+Bandeja
+Idioma
+ES
+EN
+PT
+0
+Todo
+Bebé
+Niña
+Niño
+Pre-teen
+Carrito
+
+Revisá las prendas antes de finalizar la compra.
+
+Carrito
+0
+
+Tu carrito está vacío.
+
+Total
+$ 0
+Finalizar compra
+
+Seguir mirando
+
+miniModa
+
+Ropa para niños, pensada para todos los días.
+
+Medios de pago: tarjeta de crédito, débito y transferencia.
+
+Atención al cliente, de lunes a viernes, de 9 a 18 h.
+
+MiniModa · Ropa para niños. Tienda de demostración — datos ficticios, sin pagos reales.
+
+Tienda
+Tienda
+Carrito
+Checkout
+Registro
+Ayuda
+Envíos
+Cambios y devoluciones
+Créditos
+Bandeja
+Legal
+Términos y condiciones
+Política de privacidad
+hola@minimoda.test
+
+Fotos de producto generadas para MiniModa.
+STORAGE_ON_CART {"localStorage":{},"sessionStorage":{},"keysLS":[],"keysSS":[]}
+CART_AFTER_RELOAD Saltar al contenido
+
+Envío gratis desde $80.000 · 3 cuotas sin interés
+
+miniModa
+Inicio
+Tienda
+Créditos
+Registro
+Checkout
+Bandeja
+Idioma
+ES
+EN
+PT
+0
+Todo
+Bebé
+Niña
+Niño
+Pre-teen
+Carrito
+
+Revisá las prendas antes de finalizar la compra.
+
+Carrito
+0
+
+Tu carrito está vacío.
+
+Total
+$ 0
+Finalizar compra
+
+Seguir mirando
+
+miniModa
+
+Ropa para niños, pensada para todos los días.
+
+Medios de pago: tarjeta de crédito, débito y transferencia.
+
+Atención al cliente, de lunes a viernes, de 9 a 18 h.
+
+MiniModa · Ropa para niños. Tienda de demostración — datos ficticios, sin pagos reales.
+
+Tienda
+Tienda
+Carrito
+Checkout
+Registro
+Ayuda
+Envíos
+Cambios y devoluciones
+Créditos
+Bandeja
+Legal
+Términos y condiciones
+Política de privacidad
+hola@minimoda.test
+
+Fotos de producto generadas para MiniModa.
+STORAGE_AFTER_RELOAD {"localStorage":{},"sessionStorage":{},"keysLS":[],"keysSS":[]}
+EMPTY_CART Saltar al contenido
+
+Envío gratis desde $80.000 · 3 cuotas sin interés
+
+miniModa
+Inicio
+Tienda
+Créditos
+Registro
+Checkout
+Bandeja
+Idioma
+ES
+EN
+PT
+0
+Todo
+Bebé
+Niña
+Niño
+Pre-teen
+Carrito
+
+Revisá las prendas antes de finalizar la compra.
+
+Carrito
+0
+
+Tu carrito está vacío.
+
+Total
+$ 0
+Finalizar compra
+
+Seguir mirando
+
+miniModa
+
+Ropa para niños, pensada para todos los días.
+
+Medios de pago: tarjeta de crédito, débito y transferencia.
+
+Atención al cliente, de lunes a viernes, de 9 a 18 h.
+
+MiniModa · Ropa para niños. Tienda de demostración — datos ficticios, sin pagos reales.
+
+Tienda
+Tienda
+Carrito
+Checkout
+Registro
+Ayuda
+Envíos
+Cambios y devoluciones
+Créditos
+Bandeja
+Legal
+Términos y condiciones
+Política de privacidad
+hola@minimoda.test
+
+Fotos de producto generadas para MiniModa.
+EMPTY_CHECKOUT Saltar al contenido
+
+Envío gratis desde $80.000 · 3 cuotas sin interés
+
+miniModa
+Inicio
+Tienda
+Créditos
+Registro
+Checkout
+Bandeja
+Idioma
+ES
+EN
+PT
+0
+Todo
+Bebé
+Niña
+Niño
+Pre-teen
+Checkout
+
+Finalizá tu compra en MiniModa. Enviamos a cualquier país. Validá los formatos y usá las tarjetas de prueba para aprobar o rechazar el pago.
+
+Datos + envío
+país y dirección
+→
+Tarjeta
+de prueba
+→
+Autorización
+aprueba/rechaza
+→
+Orden + email
+va a la Bandeja
+Tarjetas de prueba (bypass)
+1. Datos y envío
+Nombre
+Dirección
+Email
+País de envío
+Argentina
+Brasil
+Chile
+Uruguay
+Paraguay
+Bolivia
+Perú
+Colombia
+México
+Ecuador
+Venezuela
+España
+Estados Unidos
+Italia
+Francia
+Alemania
+Japón
+Australia
+Costo de envío: $ 3.500
+2. Pago
+Número de tarjeta
+Vencimiento (MM/AA)
+
+Formato MM/AA.
+
+CVV
+3. Confirmación
+Confirmar compra
+Resumen
+
+Todavía no hay prendas en el carrito.
+
+Subtotal de prendas
+$ 0
+Envío
+$ 3.500
+Estimado
+$ 3.500
+
+miniModa
+
+Ropa para niños, pensada para todos los días.
+
+Medios de pago: tarjeta de crédito, débito y transferencia.
+
+Atención al cliente, de lunes a viernes, de 9 a 18 h.
+
+MiniModa · Ropa para niños. Tienda de demostración — datos ficticios, sin pagos reales.
+
+Tienda
+Tienda
+Carrito
+Checkout
+Registro
+Ayuda
+Envíos
+Cambios y devoluciones
+Créditos
+Bandeja
+Legal
+Términos y condiciones
+Política de privacidad
+hola@minimoda.test
+
+Fotos de producto generadas para MiniModa.
+EMPTY_CHECKOUT_BTNS [{"tag":"BUTTON","type":"button","text":"","disabled":false},{"tag":"BUTTON","type":"submit","text":"Confirmar compra","disabled":false}]
+EMPTY_CONFIRM {"found":true,"text":"Confirmar compra","disabled":false}
+AFTER_EMPTY_CONFIRM Saltar al contenido
+
+Envío gratis desde $80.000 · 3 cuotas sin interés
+
+miniModa
+Inicio
+Tienda
+Créditos
+Registro
+Checkout
+Bandeja
+Idioma
+ES
+EN
+PT
+0
+Todo
+Bebé
+Niña
+Niño
+Pre-teen
+Checkout
+
+Finalizá tu compra en MiniModa. Enviamos a cualquier país. Validá los formatos y usá las tarjetas de prueba para aprobar o rechazar el pago.
+
+Datos + envío
+país y dirección
+→
+Tarjeta
+de prueba
+→
+Autorización
+aprueba/rechaza
+→
+Orden + email
+va a la Bandeja
+Tarjetas de prueba (bypass)
+Revisá los campos marcados.
+1. Datos y envío
+Nombre
+El nombre es obligatorio.
+Dirección
+La dirección es obligatoria.
+Email
+El email es obligatorio.
+País de envío
+Argentina
+Brasil
+Chile
+Uruguay
+Paraguay
+Bolivia
+Perú
+Colombia
+México
+Ecuador
+Venezuela
+España
+Estados Unidos
+Italia
+Francia
+Alemania
+Japón
+Australia
+Costo de envío: $ 3.500
+2. Pago
+Número de tarjeta
+El número de tarjeta es obligatorio.
+Vencimiento (MM/AA)
+
+Formato MM/AA.
+
+El vencimiento es obligatorio.
+CVV
+El CVV es obligatorio.
+3. Confirmación
+Confirmar compra
+Resumen
+
+Todavía no hay prendas en el carrito.
+
+Subtotal de prendas
+$ 0
+Envío
+$ 3.500
+Estimado
+$ 3.500
+
+miniModa
+
+Ropa para niños, pensada para todos los días.
+
+Medios de pago: tarjeta de crédito, débito y transferencia.
+
+Atención al cliente, de lunes a viernes, de 9 a 18 h.
+
+MiniModa · Ropa para niños. Tienda de demostración — datos ficticios, sin pagos reales.
+
+Tienda
+Tienda
+Carrito
+Checkout
+Registro
+Ayuda
+Envíos
+Cambios y devoluciones
+Créditos
+Bandeja
+Legal
+Términos y condiciones
+Política de privacidad
+hola@minimoda.test
+
+Fotos de producto generadas para MiniModa.
+PRODUCT_3_SNIP ["Saltar al contenido","Envío gratis desde $80.000 · 3 cuotas sin interés","miniModa","Inicio","Tienda","Créditos","Registro","Checkout","Bandeja","Idioma","ES","EN","PT","0","Todo","Bebé","Niña","Niño","Pre-teen","Inicio","/","Tienda","/","Gorrito de Lana Osito","Bebé (0-2)","Gorrito de Lana Osito","Color: Amarillo · Talla: Único","Talle","Único","$ 5.600","3 cuotas sin interés de $ 1.867","Stock: 25","Talle Único. Cambios dentro de 30 días, con la prenda sin uso.","Agregar al carrito","Ver carrito","También te puede gustar","Bebé (0-2)","Body Manga Larga Estrellitas","$ 10.600 20% menos","$ 8.500"]
+CHECKOUT_A_RAW Saltar al contenido
+
+Envío gratis desde $80.000 · 3 cuotas sin interés
+
+miniModa
+Inicio
+Tienda
+Créditos
+Registro
+Checkout
+Bandeja
+Idioma
+ES
+EN
+PT
+0
+Todo
+Bebé
+Niña
+Niño
+Pre-teen
+Checkout
+
+Finalizá tu compra en MiniModa. Enviamos a cualquier país. Validá los formatos y usá las tarjetas de prueba para aprobar o rechazar el pago.
+
+Datos + envío
+país y dirección
+→
+Tarjeta
+de prueba
+→
+Autorización
+aprueba/rechaza
+→
+Orden + email
+va a la Bandeja
+Tarjetas de prueba (bypass)
+1. Datos y envío
+Nombre
+Dirección
+Email
+País de envío
+Argentina
+Brasil
+Chile
+Uruguay
+Paraguay
+Bolivia
+Perú
+Colombia
+México
+Ecuador
+Venezuela
+España
+Estados Unidos
+Italia
+Francia
+Alemania
+Japón
+Australia
+Costo de envío: $ 3.500
+2. Pago
+Número de tarjeta
+Vencimiento (MM/AA)
+
+Formato MM/AA.
+
+CVV
+3. Confirmación
+Confirmar compra
+Resumen
+
+Todavía no hay prendas en el carrito.
+
+Subtotal de prendas
+$ 0
+Envío
+$ 3.500
+Estimado
+$ 3.500
+
+miniModa
+
+Ropa para niños, pensada para todos los días.
+
+Medios de pago: tarjeta de crédito, débito y transferencia.
+
+Atención al cliente, de lunes a viernes, de 9 a 18 h.
+
+MiniModa · Ropa para niños. Tienda de demostración — datos ficticios, sin pagos reales.
+
+Tienda
+Tienda
+Carrito
+Checkout
+Registro
+Ayuda
+Envíos
+Cambios y devoluciones
+Créditos
+Bandeja
+Legal
+Términos y condiciones
+Política de privacidad
+hola@minimoda.test
+
+Fotos de producto generadas para MiniModa.
+CHECKOUT_FIELDS [{"tag":"SELECT","type":"select-one","name":"","id":"locale-switch","label":"Idioma"},{"tag":"INPUT","type":"text","name":"nombre","id":"input-nombre","placeholder":"","label":"Nombre"},{"tag":"INPUT","type":"text","name":"direccion","id":"input-direccion","placeholder":"","label":"Dirección"},{"tag":"INPUT","type":"email","name":"email","id":"input-email","placeholder":"","label":"Email"},{"tag":"SELECT","type":"select-one","name":"pais","id":"input-pais","label":"País de envío"},{"tag":"INPUT","type":"text","name":"tarjeta","id":"input-tarjeta","placeholder":"16 dígitos","label":"Número de tarjeta"},{"tag":"INPUT","type":"text","name":"vencimiento","id":"input-vencimiento","placeholder":"MM/AA","label":"Vencimiento (MM/AA)"},{"tag":"INPUT","type":"text","name":"cvv","id":"input-cvv","placeholder":"3 o 4 dígitos","label":"CVV"}]
+FILLED nombre Ana Prueba type
+FILLED dirección Calle Falsa 123 type
+FILLED direccion Calle Falsa 123 type
+FILLED email qa.practica@ejemplo.test type
+FILLED tarjeta 4111111111111111 type
+FILLED vencimiento 12/28 type
+FILLED cvv 123 type
+COUNTRY {"id":"input-pais","name":"pais","value":"AR","text":"Argentina"}
+CHECKOUT_A_AFTER_FILL Saltar al contenido
+
+Envío gratis desde $80.000 · 3 cuotas sin interés
+
+miniModa
+Inicio
+Tienda
+Créditos
+Registro
+Checkout
+Bandeja
+Idioma
+ES
+EN
+PT
+0
+Todo
+Bebé
+Niña
+Niño
+Pre-teen
+Checkout
+
+Finalizá tu compra en MiniModa. Enviamos a cualquier país. Validá los formatos y usá las tarjetas de prueba para aprobar o rechazar el pago.
+
+Datos + envío
+país y dirección
+→
+Tarjeta
+de prueba
+→
+Autorización
+aprueba/rechaza
+→
+Orden + email
+va a la Bandeja
+Tarjetas de prueba (bypass)
+1. Datos y envío
+Nombre
+Dirección
+Email
+País de envío
+Argentina
+Brasil
+Chile
+Uruguay
+Paraguay
+Bolivia
+Perú
+Colombia
+México
+Ecuador
+Venezuela
+España
+Estados Unidos
+Italia
+Francia
+Alemania
+Japón
+Australia
+Costo de envío: $ 3.500
+2. Pago
+Número de tarjeta
+Vencimiento (MM/AA)
+
+Formato MM/AA.
+
+CVV
+3. Confirmación
+Confirmar compra
+Resumen
+
+Todavía no hay prendas en el carrito.
+
+Subtotal de prendas
+$ 0
+Envío
+$ 3.500
+Estimado
+$ 3.500
+
+miniModa
+
+Ropa para niños, pensada para todos los días.
+
+Medios de pago: tarjeta de crédito, débito y transferencia.
+
+Atención al cliente, de lunes a viernes, de 9 a 18 h.
+
+MiniModa · Ropa para niños. Tienda de demostración — datos ficticios, sin pagos reales.
+
+Tienda
+Tienda
+Carrito
+Checkout
+Registro
+Ayuda
+Envíos
+Cambios y devoluciones
+Créditos
+Bandeja
+Legal
+Términos y condiciones
+Política de privacidad
+hola@minimoda.test
+
+Fotos de producto generadas para MiniModa.
+CATALOG [{"id":"1","href":"/producto/1","text":""},{"id":"2","href":"/producto/2","text":""},{"id":"3","href":"/producto/3","text":""},{"id":"4","href":"/producto/4","text":""},{"id":"5","href":"/producto/5","text":""},{"id":"6","href":"/producto/6","text":""},{"id":"7","href":"/producto/7","text":""},{"id":"8","href":"/producto/8","text":""},{"id":"9","href":"/producto/9","text":""},{"id":"10","href":"/producto/10","text":""},{"id":"11","href":"/producto/11","text":""},{"id":"12","href":"/producto/12","text":""}]
+PRODUCT_9_SNIP ["Saltar al contenido","Envío gratis desde $80.000 · 3 cuotas sin interés","miniModa","Inicio","Tienda","Créditos","Registro","Checkout","Bandeja","Idioma","ES","EN","PT","0","Todo","Bebé","Niña","Niño","Pre-teen","Inicio","/","Tienda","/","Campera Rompeviento Deportiva","Destacado","Pre-teen (9-12)","Campera Rompeviento Deportiva","Color: Rojo · Talla: 10","Talle","10","$ 30.600 20% menos","$ 24.500","3 cuotas sin interés de $ 8.167","Stock: 6","Talle 10. Cambios dentro de 30 días, con la prenda sin uso.","Agregar al carrito","Ver carrito","También te puede gustar","Pre-teen (9-12)","Jean Slim Urbano"]
+CART_B Saltar al contenido
+
+Envío gratis desde $80.000 · 3 cuotas sin interés
+
+miniModa
+Inicio
+Tienda
+Créditos
+Registro
+Checkout
+Bandeja
+Idioma
+ES
+EN
+PT
+0
+Todo
+Bebé
+Niña
+Niño
+Pre-teen
+Carrito
+
+Revisá las prendas antes de finalizar la compra.
+
+Carrito
+0
+
+Tu carrito está vacío.
+
+Total
+$ 0
+Finalizar compra
+
+Seguir mirando
+
+miniModa
+
+Ropa para niños, pensada para todos los días.
+
+Medios de pago: tarjeta de crédito, débito y transferencia.
+
+Atención al cliente, de lunes a viernes, de 9 a 18 h.
+
+MiniModa · Ropa para niños. Tienda de demostración — datos ficticios, sin pagos reales.
+
+Tienda
+Tienda
+Carrito
+Checkout
+Registro
+Ayuda
+Envíos
+Cambios y devoluciones
+Créditos
+Bandeja
+Legal
+Términos y condiciones
+Política de privacidad
+hola@minimoda.test
+
+Fotos de producto generadas para MiniModa.
+CHECKOUT_FIELDS [{"tag":"SELECT","type":"select-one","name":"","id":"locale-switch","label":"Idioma"},{"tag":"INPUT","type":"text","name":"nombre","id":"input-nombre","placeholder":"","label":"Nombre"},{"tag":"INPUT","type":"text","name":"direccion","id":"input-direccion","placeholder":"","label":"Dirección"},{"tag":"INPUT","type":"email","name":"email","id":"input-email","placeholder":"","label":"Email"},{"tag":"SELECT","type":"select-one","name":"pais","id":"input-pais","label":"País de envío"},{"tag":"INPUT","type":"text","name":"tarjeta","id":"input-tarjeta","placeholder":"16 dígitos","label":"Número de tarjeta"},{"tag":"INPUT","type":"text","name":"vencimiento","id":"input-vencimiento","placeholder":"MM/AA","label":"Vencimiento (MM/AA)"},{"tag":"INPUT","type":"text","name":"cvv","id":"input-cvv","placeholder":"3 o 4 dígitos","label":"CVV"}]
+FILLED nombre Ana Prueba type
+FILLED dirección Calle Falsa 123 type
+FILLED direccion Calle Falsa 123 type
+FILLED email qa.practica@ejemplo.test type
+FILLED tarjeta 4111111111111111 type
+FILLED vencimiento 12/28 type
+FILLED cvv 123 type
+COUNTRY {"id":"input-pais","name":"pais","value":"AR","text":"Argentina"}
+CHECKOUT_B_50_80 Saltar al contenido
+
+Envío gratis desde $80.000 · 3 cuotas sin interés
+
+miniModa
+Inicio
+Tienda
+Créditos
+Registro
+Checkout
+Bandeja
+Idioma
+ES
+EN
+PT
+0
+Todo
+Bebé
+Niña
+Niño
+Pre-teen
+Checkout
+
+Finalizá tu compra en MiniModa. Enviamos a cualquier país. Validá los formatos y usá las tarjetas de prueba para aprobar o rechazar el pago.
+
+Datos + envío
+país y dirección
+→
+Tarjeta
+de prueba
+→
+Autorización
+aprueba/rechaza
+→
+Orden + email
+va a la Bandeja
+Tarjetas de prueba (bypass)
+1. Datos y envío
+Nombre
+Dirección
+Email
+País de envío
+Argentina
+Brasil
+Chile
+Uruguay
+Paraguay
+Bolivia
+Perú
+Colombia
+México
+Ecuador
+Venezuela
+España
+Estados Unidos
+Italia
+Francia
+Alemania
+Japón
+Australia
+Costo de envío: $ 3.500
+2. Pago
+Número de tarjeta
+Vencimiento (MM/AA)
+
+Formato MM/AA.
+
+CVV
+3. Confirmación
+Confirmar compra
+Resumen
+
+Todavía no hay prendas en el carrito.
+
+Subtotal de prendas
+$ 0
+Envío
+$ 3.500
+Estimado
+$ 3.500
+
+miniModa
+
+Ropa para niños, pensada para todos los días.
+
+Medios de pago: tarjeta de crédito, débito y transferencia.
+
+Atención al cliente, de lunes a viernes, de 9 a 18 h.
+
+MiniModa · Ropa para niños. Tienda de demostración — datos ficticios, sin pagos reales.
+
+Tienda
+Tienda
+Carrito
+Checkout
+Registro
+Ayuda
+Envíos
+Cambios y devoluciones
+Créditos
+Bandeja
+Legal
+Términos y condiciones
+Política de privacidad
+hola@minimoda.test
+
+Fotos de producto generadas para MiniModa.
+PRODUCT_9_SNIP ["Saltar al contenido","Envío gratis desde $80.000 · 3 cuotas sin interés","miniModa","Inicio","Tienda","Créditos","Registro","Checkout","Bandeja","Idioma","ES","EN","PT","0","Todo","Bebé","Niña","Niño","Pre-teen","Inicio","/","Tienda","/","Campera Rompeviento Deportiva","Destacado","Pre-teen (9-12)","Campera Rompeviento Deportiva","Color: Rojo · Talla: 10","Talle","10","$ 30.600 20% menos","$ 24.500","3 cuotas sin interés de $ 8.167","Stock: 6","Talle 10. Cambios dentro de 30 días, con la prenda sin uso.","Agregar al carrito","Ver carrito","También te puede gustar","Pre-teen (9-12)","Jean Slim Urbano"]
+CART_C Saltar al contenido
+
+Envío gratis desde $80.000 · 3 cuotas sin interés
+
+miniModa
+Inicio
+Tienda
+Créditos
+Registro
+Checkout
+Bandeja
+Idioma
+ES
+EN
+PT
+0
+Todo
+Bebé
+Niña
+Niño
+Pre-teen
+Carrito
+
+Revisá las prendas antes de finalizar la compra.
+
+Carrito
+0
+
+Tu carrito está vacío.
+
+Total
+$ 0
+Finalizar compra
+
+Seguir mirando
+
+miniModa
+
+Ropa para niños, pensada para todos los días.
+
+Medios de pago: tarjeta de crédito, débito y transferencia.
+
+Atención al cliente, de lunes a viernes, de 9 a 18 h.
+
+MiniModa · Ropa para niños. Tienda de demostración — datos ficticios, sin pagos reales.
+
+Tienda
+Tienda
+Carrito
+Checkout
+Registro
+Ayuda
+Envíos
+Cambios y devoluciones
+Créditos
+Bandeja
+Legal
+Términos y condiciones
+Política de privacidad
+hola@minimoda.test
+
+Fotos de producto generadas para MiniModa.
+CHECKOUT_FIELDS [{"tag":"SELECT","type":"select-one","name":"","id":"locale-switch","label":"Idioma"},{"tag":"INPUT","type":"text","name":"nombre","id":"input-nombre","placeholder":"","label":"Nombre"},{"tag":"INPUT","type":"text","name":"direccion","id":"input-direccion","placeholder":"","label":"Dirección"},{"tag":"INPUT","type":"email","name":"email","id":"input-email","placeholder":"","label":"Email"},{"tag":"SELECT","type":"select-one","name":"pais","id":"input-pais","label":"País de envío"},{"tag":"INPUT","type":"text","name":"tarjeta","id":"input-tarjeta","placeholder":"16 dígitos","label":"Número de tarjeta"},{"tag":"INPUT","type":"text","name":"vencimiento","id":"input-vencimiento","placeholder":"MM/AA","label":"Vencimiento (MM/AA)"},{"tag":"INPUT","type":"text","name":"cvv","id":"input-cvv","placeholder":"3 o 4 dígitos","label":"CVV"}]
+FILLED nombre Ana Prueba type
+FILLED dirección Calle Falsa 123 type
+FILLED direccion Calle Falsa 123 type
+FILLED email qa.practica@ejemplo.test type
+FILLED tarjeta 4111111111111111 type
+FILLED vencimiento 12/28 type
+FILLED cvv 123 type
+COUNTRY {"id":"input-pais","name":"pais","value":"AR","text":"Argentina"}
+CHECKOUT_C_OVER_80 Saltar al contenido
+
+Envío gratis desde $80.000 · 3 cuotas sin interés
+
+miniModa
+Inicio
+Tienda
+Créditos
+Registro
+Checkout
+Bandeja
+Idioma
+ES
+EN
+PT
+0
+Todo
+Bebé
+Niña
+Niño
+Pre-teen
+Checkout
+
+Finalizá tu compra en MiniModa. Enviamos a cualquier país. Validá los formatos y usá las tarjetas de prueba para aprobar o rechazar el pago.
+
+Datos + envío
+país y dirección
+→
+Tarjeta
+de prueba
+→
+Autorización
+aprueba/rechaza
+→
+Orden + email
+va a la Bandeja
+Tarjetas de prueba (bypass)
+1. Datos y envío
+Nombre
+Dirección
+Email
+País de envío
+Argentina
+Brasil
+Chile
+Uruguay
+Paraguay
+Bolivia
+Perú
+Colombia
+México
+Ecuador
+Venezuela
+España
+Estados Unidos
+Italia
+Francia
+Alemania
+Japón
+Australia
+Costo de envío: $ 3.500
+2. Pago
+Número de tarjeta
+Vencimiento (MM/AA)
+
+Formato MM/AA.
+
+CVV
+3. Confirmación
+Confirmar compra
+Resumen
+
+Todavía no hay prendas en el carrito.
+
+Subtotal de prendas
+$ 0
+Envío
+$ 3.500
+Estimado
+$ 3.500
+
+miniModa
+
+Ropa para niños, pensada para todos los días.
+
+Medios de pago: tarjeta de crédito, débito y transferencia.
+
+Atención al cliente, de lunes a viernes, de 9 a 18 h.
+
+MiniModa · Ropa para niños. Tienda de demostración — datos ficticios, sin pagos reales.
+
+Tienda
+Tienda
+Carrito
+Checkout
+Registro
+Ayuda
+Envíos
+Cambios y devoluciones
+Créditos
+Bandeja
+Legal
+Términos y condiciones
+Política de privacidad
+hola@minimoda.test
+
+Fotos de producto generadas para MiniModa.
+CHECKOUT_FIELDS [{"tag":"SELECT","type":"select-one","name":"","id":"locale-switch","label":"Idioma"},{"tag":"INPUT","type":"text","name":"nombre","id":"input-nombre","placeholder":"","label":"Nombre"},{"tag":"INPUT","type":"text","name":"direccion","id":"input-direccion","placeholder":"","label":"Dirección"},{"tag":"INPUT","type":"email","name":"email","id":"input-email","placeholder":"","label":"Email"},{"tag":"SELECT","type":"select-one","name":"pais","id":"input-pais","label":"País de envío"},{"tag":"INPUT","type":"text","name":"tarjeta","id":"input-tarjeta","placeholder":"16 dígitos","label":"Número de tarjeta"},{"tag":"INPUT","type":"text","name":"vencimiento","id":"input-vencimiento","placeholder":"MM/AA","label":"Vencimiento (MM/AA)"},{"tag":"INPUT","type":"text","name":"cvv","id":"input-cvv","placeholder":"3 o 4 dígitos","label":"CVV"}]
+FILLED nombre Ana Prueba type
+FILLED dirección Calle Falsa 123 type
+FILLED direccion Calle Falsa 123 type
+FILLED email qa.practica@ejemplo.test type
+FILLED tarjeta 4111111111111111 type
+FILLED vencimiento 12/28 type
+FILLED cvv 123 type
+COUNTRY {"id":"input-pais","name":"pais","value":"AR","text":"Argentina"}
+COUPON_TYPED MINIMODA10 false
+CHECKOUT_C_MINIMODA10 Saltar al contenido
+
+Envío gratis desde $80.000 · 3 cuotas sin interés
+
+miniModa
+Inicio
+Tienda
+Créditos
+Registro
+Checkout
+Bandeja
+Idioma
+ES
+EN
+PT
+0
+Todo
+Bebé
+Niña
+Niño
+Pre-teen
+Checkout
+
+Finalizá tu compra en MiniModa. Enviamos a cualquier país. Validá los formatos y usá las tarjetas de prueba para aprobar o rechazar el pago.
+
+Datos + envío
+país y dirección
+→
+Tarjeta
+de prueba
+→
+Autorización
+aprueba/rechaza
+→
+Orden + email
+va a la Bandeja
+Tarjetas de prueba (bypass)
+1. Datos y envío
+Nombre
+Dirección
+Email
+País de envío
+Argentina
+Brasil
+Chile
+Uruguay
+Paraguay
+Bolivia
+Perú
+Colombia
+México
+Ecuador
+Venezuela
+España
+Estados Unidos
+Italia
+Francia
+Alemania
+Japón
+Australia
+Costo de envío: $ 3.500
+2. Pago
+Número de tarjeta
+Vencimiento (MM/AA)
+
+Formato MM/AA.
+
+CVV
+3. Confirmación
+Confirmar compra
+Resumen
+
+Todavía no hay prendas en el carrito.
+
+Subtotal de prendas
+$ 0
+Envío
+$ 3.500
+Estimado
+$ 3.500
+
+miniModa
+
+Ropa para niños, pensada para todos los días.
+
+Medios de pago: tarjeta de crédito, débito y transferencia.
+
+Atención al cliente, de lunes a viernes, de 9 a 18 h.
+
+MiniModa · Ropa para niños. Tienda de demostración — datos ficticios, sin pagos reales.
+
+Tienda
+Tienda
+Carrito
+Checkout
+Registro
+Ayuda
+Envíos
+Cambios y devoluciones
+Créditos
+Bandeja
+Legal
+Términos y condiciones
+Política de privacidad
+hola@minimoda.test
+
+Fotos de producto generadas para MiniModa.
+PRODUCT_3_SNIP ["Saltar al contenido","Envío gratis desde $80.000 · 3 cuotas sin interés","miniModa","Inicio","Tienda","Créditos","Registro","Checkout","Bandeja","Idioma","ES","EN","PT","0","Todo","Bebé","Niña","Niño","Pre-teen","Inicio","/","Tienda","/","Gorrito de Lana Osito","Bebé (0-2)","Gorrito de Lana Osito","Color: Amarillo · Talla: Único","Talle","Único","$ 5.600","3 cuotas sin interés de $ 1.867","Stock: 25","Talle Único. Cambios dentro de 30 días, con la prenda sin uso.","Agregar al carrito","Ver carrito","También te puede gustar","Bebé (0-2)","Body Manga Larga Estrellitas","$ 10.600 20% menos","$ 8.500"]
+CHECKOUT_FIELDS [{"tag":"SELECT","type":"select-one","name":"","id":"locale-switch","label":"Idioma"},{"tag":"INPUT","type":"text","name":"nombre","id":"input-nombre","placeholder":"","label":"Nombre"},{"tag":"INPUT","type":"text","name":"direccion","id":"input-direccion","placeholder":"","label":"Dirección"},{"tag":"INPUT","type":"email","name":"email","id":"input-email","placeholder":"","label":"Email"},{"tag":"SELECT","type":"select-one","name":"pais","id":"input-pais","label":"País de envío"},{"tag":"INPUT","type":"text","name":"tarjeta","id":"input-tarjeta","placeholder":"16 dígitos","label":"Número de tarjeta"},{"tag":"INPUT","type":"text","name":"vencimiento","id":"input-vencimiento","placeholder":"MM/AA","label":"Vencimiento (MM/AA)"},{"tag":"INPUT","type":"text","name":"cvv","id":"input-cvv","placeholder":"3 o 4 dígitos","label":"CVV"}]
+FILLED nombre Ana Prueba type
+FILLED dirección Calle Falsa 123 type
+FILLED direccion Calle Falsa 123 type
+FILLED email qa.practica@ejemplo.test type
+FILLED tarjeta 4111111111111111 type
+FILLED vencimiento 12/28 type
+FILLED cvv 123 type
+COUNTRY {"id":"input-pais","name":"pais","value":"AR","text":"Argentina"}
+COUPON_TYPED MINIMODA10 false
+CHECKOUT_D_MINIMODA10 Saltar al contenido
+
+Envío gratis desde $80.000 · 3 cuotas sin interés
+
+miniModa
+Inicio
+Tienda
+Créditos
+Registro
+Checkout
+Bandeja
+Idioma
+ES
+EN
+PT
+0
+Todo
+Bebé
+Niña
+Niño
+Pre-teen
+Checkout
+
+Finalizá tu compra en MiniModa. Enviamos a cualquier país. Validá los formatos y usá las tarjetas de prueba para aprobar o rechazar el pago.
+
+Datos + envío
+país y dirección
+→
+Tarjeta
+de prueba
+→
+Autorización
+aprueba/rechaza
+→
+Orden + email
+va a la Bandeja
+Tarjetas de prueba (bypass)
+1. Datos y envío
+Nombre
+Dirección
+Email
+País de envío
+Argentina
+Brasil
+Chile
+Uruguay
+Paraguay
+Bolivia
+Perú
+Colombia
+México
+Ecuador
+Venezuela
+España
+Estados Unidos
+Italia
+Francia
+Alemania
+Japón
+Australia
+Costo de envío: $ 3.500
+2. Pago
+Número de tarjeta
+Vencimiento (MM/AA)
+
+Formato MM/AA.
+
+CVV
+3. Confirmación
+Confirmar compra
+Resumen
+
+Todavía no hay prendas en el carrito.
+
+Subtotal de prendas
+$ 0
+Envío
+$ 3.500
+Estimado
+$ 3.500
+
+miniModa
+
+Ropa para niños, pensada para todos los días.
+
+Medios de pago: tarjeta de crédito, débito y transferencia.
+
+Atención al cliente, de lunes a viernes, de 9 a 18 h.
+
+MiniModa · Ropa para niños. Tienda de demostración — datos ficticios, sin pagos reales.
+
+Tienda
+Tienda
+Carrito
+Checkout
+Registro
+Ayuda
+Envíos
+Cambios y devoluciones
+Créditos
+Bandeja
+Legal
+Términos y condiciones
+Política de privacidad
+hola@minimoda.test
+
+Fotos de producto generadas para MiniModa.
+PRODUCT_3_SNIP ["Saltar al contenido","Envío gratis desde $80.000 · 3 cuotas sin interés","miniModa","Inicio","Tienda","Créditos","Registro","Checkout","Bandeja","Idioma","ES","EN","PT","0","Todo","Bebé","Niña","Niño","Pre-teen","Inicio","/","Tienda","/","Gorrito de Lana Osito","Bebé (0-2)","Gorrito de Lana Osito","Color: Amarillo · Talla: Único","Talle","Único","$ 5.600","3 cuotas sin interés de $ 1.867","Stock: 25","Talle Único. Cambios dentro de 30 días, con la prenda sin uso.","Agregar al carrito","Ver carrito","También te puede gustar","Bebé (0-2)","Body Manga Larga Estrellitas","$ 10.600 20% menos","$ 8.500"]
+CHECKOUT_FIELDS [{"tag":"SELECT","type":"select-one","name":"","id":"locale-switch","label":"Idioma"},{"tag":"INPUT","type":"text","name":"nombre","id":"input-nombre","placeholder":"","label":"Nombre"},{"tag":"INPUT","type":"text","name":"direccion","id":"input-direccion","placeholder":"","label":"Dirección"},{"tag":"INPUT","type":"email","name":"email","id":"input-email","placeholder":"","label":"Email"},{"tag":"SELECT","type":"select-one","name":"pais","id":"input-pais","label":"País de envío"},{"tag":"INPUT","type":"text","name":"tarjeta","id":"input-tarjeta","placeholder":"16 dígitos","label":"Número de tarjeta"},{"tag":"INPUT","type":"text","name":"vencimiento","id":"input-vencimiento","placeholder":"MM/AA","label":"Vencimiento (MM/AA)"},{"tag":"INPUT","type":"text","name":"cvv","id":"input-cvv","placeholder":"3 o 4 dígitos","label":"CVV"}]
+FILLED nombre Ana Prueba type
+FILLED dirección Calle Falsa 123 type
+FILLED direccion Calle Falsa 123 type
+FILLED email qa.practica@ejemplo.test type
+FILLED tarjeta 4111111111111111 type
+FILLED vencimiento 12/28 type
+FILLED cvv 123 type
+COUNTRY {"id":"input-pais","name":"pais","value":"AR","text":"Argentina"}
+COUPON_TYPED BIENVENIDA10 false
+CHECKOUT_E_BIENVENIDA10 Saltar al contenido
+
+Envío gratis desde $80.000 · 3 cuotas sin interés
+
+miniModa
+Inicio
+Tienda
+Créditos
+Registro
+Checkout
+Bandeja
+Idioma
+ES
+EN
+PT
+0
+Todo
+Bebé
+Niña
+Niño
+Pre-teen
+Checkout
+
+Finalizá tu compra en MiniModa. Enviamos a cualquier país. Validá los formatos y usá las tarjetas de prueba para aprobar o rechazar el pago.
+
+Datos + envío
+país y dirección
+→
+Tarjeta
+de prueba
+→
+Autorización
+aprueba/rechaza
+→
+Orden + email
+va a la Bandeja
+Tarjetas de prueba (bypass)
+1. Datos y envío
+Nombre
+Dirección
+Email
+País de envío
+Argentina
+Brasil
+Chile
+Uruguay
+Paraguay
+Bolivia
+Perú
+Colombia
+México
+Ecuador
+Venezuela
+España
+Estados Unidos
+Italia
+Francia
+Alemania
+Japón
+Australia
+Costo de envío: $ 3.500
+2. Pago
+Número de tarjeta
+Vencimiento (MM/AA)
+
+Formato MM/AA.
+
+CVV
+3. Confirmación
+Confirmar compra
+Resumen
+
+Todavía no hay prendas en el carrito.
+
+Subtotal de prendas
+$ 0
+Envío
+$ 3.500
+Estimado
+$ 3.500
+
+miniModa
+
+Ropa para niños, pensada para todos los días.
+
+Medios de pago: tarjeta de crédito, débito y transferencia.
+
+Atención al cliente, de lunes a viernes, de 9 a 18 h.
+
+MiniModa · Ropa para niños. Tienda de demostración — datos ficticios, sin pagos reales.
+
+Tienda
+Tienda
+Carrito
+Checkout
+Registro
+Ayuda
+Envíos
+Cambios y devoluciones
+Créditos
+Bandeja
+Legal
+Términos y condiciones
+Política de privacidad
+hola@minimoda.test
+
+Fotos de producto generadas para MiniModa.
+REGISTER {"passwordLen":6,"edad":20} URL https://minimoda-navy.vercel.app/registro
+REGISTER_BODY_SNIP ["Crear cuenta\n\nRegistrate en MiniModa. Este formulario tiene validaciones para practicar boundary testing y pruebas negativas.\n\nRevisá los campos marcados.\nNombre\nEmail\nContraseña\n\nMínimo 8 caracteres.\n\nLa contraseña debe tener al menos 8 caracteres.\nConfirmar contraseña\nEdad\n\nNúmero entero entre 13 y 120.\n\nPaís\nSeleccioná un país\nArgentina\nChile\nUruguay\nParaguay\nBolivia\nPerú\nColombia\nMéxico\nEspaña\nAcepto los términos y condiciones\n\nLeer términos y condiciones\n\nCrear cuenta\nIngresar\n\nSi ya tenés cuenta, entrá con tu email. El ingreso es simulado: no hay cuentas reales.\n\nEmail\nContraseña\n\nMínimo 8 caracteres.\n\nIngresar\n\nminiModa\n\nRopa para niños, pensada para todos los días.\n\nMedios de pago: tarjeta de crédito, débito y transferencia.\n\nAtención al cliente, de lunes a viernes, de 9 a 18 h.\n\nMiniModa · Ropa para niños. Tienda de demostración — datos ficticios, sin pagos reales.\n\nTienda\nTienda\nCarrito\nCheckout\nRegistro\nAyuda\nEnvíos\nCambios y devoluciones\nCréditos\nBandeja\nLegal\nTérminos y condiciones\nPolítica de privacidad\nhola@minimoda.test\n\nFotos de producto generadas para MiniModa."]
+REGISTER {"passwordLen":8,"edad":16} URL https://minimoda-navy.vercel.app/registro
+REGISTER_BODY_SNIP ["Crear cuenta\n\nRegistrate en MiniModa. Este formulario tiene validaciones para practicar boundary testing y pruebas negativas.\n\n¡Registro exitoso! Bienvenido/a a MiniModa, Ana Prueba. Te enviamos un email de bienvenida (ver Bandeja).\nNombre\nEmail\nContraseña\n\nMínimo 8 caracteres.\n\nConfirmar contraseña\nEdad\n\nNúmero entero entre 13 y 120.\n\nPaís\nSeleccioná un país\nArgentina\nChile\nUruguay\nParaguay\nBolivia\nPerú\nColombia\nMéxico\nEspaña\nAcepto los términos y condiciones\n\nLeer términos y condiciones\n\nCrear cuenta\nIngresar\n\nSi ya tenés cuenta, entrá con tu email. El ingreso es simulado: no hay cuentas reales.\n\nEmail\nContraseña\n\nMínimo 8 caracteres.\n\nIngresar\n\nminiModa\n\nRopa para niños, pensada para todos los días.\n\nMedios de pago: tarjeta de crédito, débito y transferencia.\n\nAtención al cliente, de lunes a viernes, de 9 a 18 h.\n\nMiniModa · Ropa para niños. Tienda de demostración — datos ficticios, sin pagos reales.\n\nTienda\nTienda\nCarrito\nCheckout\nRegistro\nAyuda\nEnvíos\nCambios y devoluciones\nCréditos\nBandeja\nLegal\nTérminos y condiciones\nPolítica de privacidad\nhola@minimoda.test\n\nFotos de producto generadas para MiniModa."]
+REGISTER {"passwordLen":8,"edad":20} URL https://minimoda-navy.vercel.app/registro
+REGISTER_BODY_SNIP ["Crear cuenta\n\nRegistrate en MiniModa. Este formulario tiene validaciones para practicar boundary testing y pruebas negativas.\n\n¡Registro exitoso! Bienvenido/a a MiniModa, Ana Prueba. Te enviamos un email de bienvenida (ver Bandeja).\nNombre\nEmail\nContraseña\n\nMínimo 8 caracteres.\n\nConfirmar contraseña\nEdad\n\nNúmero entero entre 13 y 120.\n\nPaís\nSeleccioná un país\nArgentina\nChile\nUruguay\nParaguay\nBolivia\nPerú\nColombia\nMéxico\nEspaña\nAcepto los términos y condiciones\n\nLeer términos y condiciones\n\nCrear cuenta\nIngresar\n\nSi ya tenés cuenta, entrá con tu email. El ingreso es simulado: no hay cuentas reales.\n\nEmail\nContraseña\n\nMínimo 8 caracteres.\n\nIngresar\n\nminiModa\n\nRopa para niños, pensada para todos los días.\n\nMedios de pago: tarjeta de crédito, débito y transferencia.\n\nAtención al cliente, de lunes a viernes, de 9 a 18 h.\n\nMiniModa · Ropa para niños. Tienda de demostración — datos ficticios, sin pagos reales.\n\nTienda\nTienda\nCarrito\nCheckout\nRegistro\nAyuda\nEnvíos\nCambios y devoluciones\nCréditos\nBandeja\nLegal\nTérminos y condiciones\nPolítica de privacidad\nhola@minimoda.test\n\nFotos de producto generadas para MiniModa."]
